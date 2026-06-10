@@ -1,0 +1,558 @@
+# D&D 5e Zauber Datenbank - Deutsch
+
+## Sortierung: Nach Stufe und Alphabet
+**Stand:** D&D 5e (PHB, XGE, TCoE und weitere Quellen)
+
+---
+
+## STUFE 0 - CANTRIPS (Zaubertricks)
+
+### Acid Splash / Säurespritzer
+- **Zauberschule:** Beschwörung
+- **Stufe:** 0
+- **Klassen:** Magier, Zauberer, Artificer
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 60 feet
+- **Dauer:** Sofort
+- **Komponenten:** V, G
+- **Konzentration:** Nein
+- **Effekt:** Du erschaffst eine Säureblase an einem Punkt in Reichweite, wo sie in einer 5-Fuß-Sphäre explodiert. Jede Kreatur in dieser Sphäre muss einen Geschicklichkeitsrettungsawurf machen oder nimmt 1d6 Säureschaden.
+- **Upgrade:** Der Schaden steigt auf 2d6 (Stufe 5), 3d6 (Stufe 11) und 4d6 (Stufe 17).
+- **Quellbuch:** PHB, SRD, FF2G
+
+### Ausbessern / Mending
+- **Zauberschule:** Verwandlung
+- **Stufe:** 0
+- **Klassen:** Barde, Druide, Kleriker, Magier, Zauberer, Artificer
+- **Zauberzeit:** 1 Minute
+- **Reichweite:** Berührung
+- **Dauer:** Sofort
+- **Komponenten:** V, G, M (zwei Metallteile oder zwei Holzteile)
+- **Konzentration:** Nein
+- **Effekt:** Du reparierst ein einzelnes Objekt aus Metall oder Holz, das nicht größer als 1 Kubikfuß ist und zeigt Verschleißerscheinungen.
+- **Quellbuch:** PHB, SRD, FF2G
+
+### Befall / Infestation
+- **Zauberschule:** Beschwörung
+- **Stufe:** 0
+- **Klassen:** Druide, Hexenmeister, Magier, Zauberer
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 30 feet
+- **Dauer:** Sofort
+- **Komponenten:** V, G, M (ein lebender Floh)
+- **Konzentration:** Nein
+- **Effekt:** Eine Kreatur, die du sehen kannst, innerhalb der Reichweite muss einen Konstitutionsrettungswurf machen oder nimmt 1d4 Giftschaden.
+- **Upgrade:** Der Schaden steigt auf 2d4 (Stufe 5), 3d4 (Stufe 11) und 4d4 (Stufe 17).
+- **Quellbuch:** XGE
+
+### Blitzköder / Lightning Lure
+- **Zauberschule:** Hervorrufung
+- **Stufe:** 0
+- **Klassen:** Hexenmeister, Magier, Zauberer, Artificer
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** Selbst (15 feet)
+- **Dauer:** Sofort
+- **Komponenten:** V
+- **Konzentration:** Nein
+- **Effekt:** Du versuchst, eine Kreatur innerhalb von 15 Fuß mit einer elektrischen Peitsche zu treffen. Mache einen Zauberfernangriff. Bei einem Treffer nimmt die Kreatur 1d8 Blitzschaden und muss einen Stärkewurf bestehen oder wird 5 Fuß zu dir herangezogen.
+- **Upgrade:** Der Schaden steigt auf 2d8 (Stufe 5), 3d8 (Stufe 11) und 4d8 (Stufe 17).
+- **Quellbuch:** TCoE, SCAG
+
+### Botschaft / Message
+- **Zauberschule:** Verwandlung
+- **Stufe:** 0
+- **Klassen:** Barde, Magier, Zauberer, Artificer
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 120 feet
+- **Dauer:** 1 Runde
+- **Komponenten:** V, G, M (ein kleines Stück Kupferdraht)
+- **Konzentration:** Nein
+- **Effekt:** Du zeigst auf eine Kreatur, die du sehen kannst, innerhalb der Reichweite und flüsterst eine Nachricht. Das Ziel hört die Nachricht und kann dir antworten, wenn es sich innerhalb der Reichweite befindet.
+- **Quellbuch:** PHB, SRD, FF2G
+
+### Booming Blade / Dröhnende Klinge
+- **Zauberschule:** Hervorrufung
+- **Stufe:** 0
+- **Klassen:** Hexenmeister, Magier, Zauberer, Artificer
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** Selbst (5 feet)
+- **Dauer:** 1 Runde
+- **Komponenten:** V, G, M (eine Waffe im Wert von mindestens 1 sp)
+- **Konzentration:** Nein
+- **Effekt:** Du konzentrierst deine magische Kraft auf eine Waffe, die du hältst, und machst einen Nahkampf-Zauberangriff gegen eine Kreatur innerhalb von 5 Fuß. Bei einem Treffer erleidet die Kreatur 1d8 Donnerschaden und muss einen Stärkewurf bestehen oder wird 5 Fuß von dir fortgestoßen.
+- **Upgrade:** Der Schaden steigt auf 2d8 (Stufe 5), 3d8 (Stufe 11) und 4d8 (Stufe 17).
+- **Quellbuch:** TCoE, SCAG
+
+### Chill Touch / Kalte Hand
+- **Zauberschule:** Nekromantie
+- **Stufe:** 0
+- **Klassen:** Hexenmeister, Magier, Zauberer
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 120 feet
+- **Dauer:** Sofort
+- **Komponenten:** V, G
+- **Konzentration:** Nein
+- **Effekt:** Du kanalisierst die Kälte des Grabes und machst einen Nahkampf-Zauberangriff gegen eine Kreatur in Reichweite. Bei einem Treffer nimmt die Kreatur 1d10 Nekromantie-Schaden und kann Trefferpunkte nicht regenerieren, bis zum Ende deines nächsten Zuges.
+- **Upgrade:** Der Schaden steigt auf 2d10 (Stufe 5), 3d10 (Stufe 11) und 4d10 (Stufe 17).
+- **Quellbuch:** PHB, SRD, FF2G
+
+### Control Flames / Flammen kontrollieren
+- **Zauberschule:** Verwandlung
+- **Stufe:** 0
+- **Klassen:** Druide, Magier, Zauberer
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 60 feet
+- **Dauer:** Konzentration, bis zu 1 Stunde
+- **Komponenten:** G
+- **Konzentration:** Ja
+- **Effekt:** Du beherrschst die Flammen innerhalb deiner Reichweite. Du kannst die Flammen vergrößern, verkleinern oder ihre Farbe ändern.
+- **Quellbuch:** XGE
+
+### Create Bonfire / Lagerfeuer erschaffen
+- **Zauberschule:** Beschwörung
+- **Stufe:** 0
+- **Klassen:** Druide, Hexenmeister, Magier, Zauberer, Artificer
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 60 feet
+- **Dauer:** Konzentration, bis zu 1 Minute
+- **Komponenten:** V, G
+- **Konzentration:** Ja
+- **Effekt:** Du erschaffst ein Lagerfeuer an einem Punkt, das du sehen kannst. Das Feuer erscheint in einem 5-Fuß-Würfel.
+- **Upgrade:** Der Schaden steigt um 1d8 für jeden Stufenlevel über 0.
+- **Quellbuch:** XGE
+
+### Dancing Lights / Tanzende Lichter
+- **Zauberschule:** Hervorrufung
+- **Stufe:** 0
+- **Klassen:** Barde, Magier, Zauberer, Artificer
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 120 feet
+- **Dauer:** Konzentration, bis zu 1 Minute
+- **Komponenten:** V, G, M (Kohle, Tinte und Phosphor, gemischt)
+- **Konzentration:** Ja
+- **Effekt:** Du erschaffst bis zu vier fackelbrot Lichter, die als Fackeln, Laternen oder leuchtende Kugeln erscheinen.
+- **Quellbuch:** PHB, SRD, FF2G
+
+### Darkvision / Dunkelsicht
+- **Zauberschule:** Verwandlung
+- **Stufe:** 2
+- **Klassen:** Druide, Magier, Waldläufer, Zauberer, Artificer
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** Berührung
+- **Dauer:** 8 Stunden
+- **Komponenten:** V, G, M (eine getrocknete Karotte)
+- **Konzentration:** Nein
+- **Effekt:** Du berührst eine willige Kreatur. Sie hat Dunkelsicht mit einer Reichweite von 150 Fuß für die Dauer.
+- **Quellbuch:** PHB, SRD, FF2G
+
+### Druidcraft / Druidenkunst
+- **Zauberschule:** Verwandlung
+- **Stufe:** 0
+- **Klassen:** Druide
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 30 feet
+- **Dauer:** Sofort
+- **Komponenten:** V, G
+- **Konzentration:** Nein
+- **Effekt:** Der Zauberer kann verschiedene kleine Naturphänomene kontrolieren, wie Pflanzen zum Blühen bringen, die Temperatur ändern oder Blätter bewegen.
+- **Quellbuch:** PHB, SRD, FF2G
+
+### Eldritch Blast / Schauriger Strahl
+- **Zauberschule:** Hervorrufung
+- **Stufe:** 0
+- **Klassen:** Hexenmeister
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 120 feet
+- **Dauer:** Sofort
+- **Komponenten:** V, G
+- **Konzentration:** Nein
+- **Effekt:** Ein Strahl aus Magischer Kraft schießt auf eine Kreatur, die du sehen kannst, in Reichweite. Mache einen Zaufernangriff. Bei einem Treffer nimmt die Kreatur 1d10 Kraftschaden.
+- **Upgrade:** Der Strahl teilt sich in einen zusätzlichen Strahl auf (Stufe 5, 11, 17).
+- **Quellbuch:** PHB, SRD, FF2G
+
+### Fire Bolt / Feuerpfeil
+- **Zauberschule:** Hervorrufung
+- **Stufe:** 0
+- **Klassen:** Magier, Zauberer, Artificer
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 120 feet
+- **Dauer:** Sofort
+- **Komponenten:** V, G
+- **Konzentration:** Nein
+- **Effekt:** Du wirfst einen Feuerball auf eine Kreatur oder ein Objekt, das du sehen kannst. Mache einen Zaufernangriff. Bei einem Treffer nimmt das Ziel 1d10 Feuersch​aden.
+- **Upgrade:** Der Schaden steigt auf 2d10 (Stufe 5), 3d10 (Stufe 11) und 4d10 (Stufe 17).
+- **Quellbuch:** PHB, SRD, FF2G
+
+### Friends / Freundschaft
+- **Zauberschule:** Verzauberung
+- **Stufe:** 0
+- **Klassen:** Barde, Hexenmeister, Magier, Zauberer
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** Selbst
+- **Dauer:** Konzentration, bis zu 1 Minute
+- **Komponenten:** G, M (ein wenig Schminke)
+- **Konzentration:** Ja
+- **Effekt:** Du weißt auf eine Kreatur, die du sehen kannst, innerhalb von 1 Fuß. Die Kreatur muss einen Charisma-Rettungswurf machen.
+- **Quellbuch:** PHB
+
+### Frost Bite / Erfrierung
+- **Zauberschule:** Hervorrufung
+- **Stufe:** 0
+- **Klassen:** Druide, Hexenmeister, Magier, Zauberer, Artificer
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 60 feet
+- **Dauer:** Sofort
+- **Komponenten:** V, G
+- **Konzentration:** Nein
+- **Effekt:** Du wirfst einen Strahl aus kalter Energie auf eine Kreatur, die du sehen kannst. Sie muss einen Konstitutionsrettungswurf machen oder nimmt 1d6 Kälteschaden.
+- **Upgrade:** Der Schaden steigt auf 2d6 (Stufe 5), 3d6 (Stufe 11) und 4d6 (Stufe 17).
+- **Quellbuch:** XGE
+
+### Green-Flame Blade / Grünfeuerklinge
+- **Zauberschule:** Hervorrufung
+- **Stufe:** 0
+- **Klassen:** Hexenmeister, Magier, Zauberer, Artificer
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** Selbst (5 feet)
+- **Dauer:** 1 Runde
+- **Komponenten:** V, G, M (eine Waffe)
+- **Konzentration:** Nein
+- **Effekt:** Als Teil dieser Aktion machst du einen Nahkampf-Zauberangriff mit einer Waffe gegen eine Kreatur in Reichweite. Bei einem Treffer erleidet die Kreatur 1d8 Feuersch​aden.
+- **Upgrade:** Der Schaden steigt auf 2d8 (Stufe 5), 3d8 (Stufe 11) und 4d8 (Stufe 17).
+- **Quellbuch:** TCoE, SCAG
+
+### Guidance / Göttliche Führung
+- **Zauberschule:** Erkenntniszauber
+- **Stufe:** 0
+- **Klassen:** Druide, Kleriker, Artificer
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 30 feet
+- **Dauer:** Konzentration, bis zu 1 Minute
+- **Komponenten:** V, G
+- **Konzentration:** Ja
+- **Effekt:** Eine Kreatur, die du siehst, innerhalb der Reichweite erhält einen W4-Bonus zu einem nächsten Rettungswurf, den sie ausführt.
+- **Quellbuch:** PHB, SRD, FF2G
+
+### Gust / Windbö
+- **Zauberschule:** Verwandlung
+- **Stufe:** 0
+- **Klassen:** Druide, Magier, Zauberer
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 30 feet
+- **Dauer:** Sofort
+- **Komponenten:** V, G
+- **Konzentration:** Nein
+- **Effekt:** Du sendest einen starken Windsto in eine Richtung, den du wählst. Jede Kreatur innerhalb von 5 Fuß des Punktes muss einen Stärkewurf bestehen.
+- **Quellbuch:** XGE
+
+### Light / Licht
+- **Zauberschule:** Hervorrufung
+- **Stufe:** 0
+- **Klassen:** Barde, Kleriker, Magier, Zauberer, Artificer
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** Berührung
+- **Dauer:** 1 Stunde
+- **Komponenten:** V, M (ein Glühwürmchen oder phosphoreszierendes Moos)
+- **Konzentration:** Nein
+- **Effekt:** Du berührst ein Objekt. Das Objekt scheint helles Licht bis zu 20 Fuß und schwaches Licht bis zu 20 Fuß mehr.
+- **Quellbuch:** PHB, SRD, FF2G, DoSI
+
+### Mage Hand / Magierhand
+- **Zauberschule:** Beschwörung
+- **Stufe:** 0
+- **Klassen:** Barde, Hexenmeister, Magier, Zauberer, Artificer
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 30 feet
+- **Dauer:** 1 Minute
+- **Komponenten:** V, G
+- **Konzentration:** Nein
+- **Effekt:** Ein unsichtbarer Zaubererarm erscheint in Reichweite. Es handelt sich um eine unkörperliche, unverwundbare Hand.
+- **Quellbuch:** PHB, SRD, FF2G, DoSI
+
+### Magic Stone / Magiestein
+- **Zauberschule:** Verwandlung
+- **Stufe:** 0
+- **Klassen:** Druide, Hexenmeister, Artificer
+- **Zauberzeit:** 1 Bonus-Aktion
+- **Reichweite:** Berührung
+- **Dauer:** 1 Stunde
+- **Komponenten:** V, G
+- **Konzentration:** Nein
+- **Effekt:** Du verhexter bis zu drei Kieselsteine, die du sehen kannst. Eine Kreatur, die du sehen kannst, innerhalb von 60 Fuß kann als Aktion einen der Steine werfen.
+- **Quellbuch:** XGE
+
+### Mending / Ausbessern
+- **Zauberschule:** Verwandlung
+- **Stufe:** 0
+- **Klassen:** Barde, Druide, Kleriker, Magier, Zauberer, Artificer
+- **Zauberzeit:** 1 Minute
+- **Reichweite:** Berührung
+- **Dauer:** Sofort
+- **Komponenten:** V, G, M (zwei Metallteile oder zwei Holzteile)
+- **Konzentration:** Nein
+- **Effekt:** Du stellst einen einzelnen gebrochenen oder beschädigten nichtmagischen Gegenstand wieder her.
+- **Quellbuch:** PHB, SRD, FF2G
+
+### Minor Illusion / Einfache Illusion
+- **Zauberschule:** Illusion
+- **Stufe:** 0
+- **Klassen:** Barde, Hexenmeister, Magier, Zauberer
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 30 feet
+- **Dauer:** 1 Minute
+- **Komponenten:** G, M (ein Stück Wolle)
+- **Konzentration:** Nein
+- **Effekt:** Du erschaffst einen nichtmagischen Ton oder ein nichtmagisches Bild.
+- **Quellbuch:** PHB, SRD, FF2G
+
+### Mold Earth / Erde formen
+- **Zauberschule:** Verwandlung
+- **Stufe:** 0
+- **Klassen:** Druide, Magier, Zauberer
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 30 feet
+- **Dauer:** Sofort oder bis zu 1 Stunde
+- **Komponenten:** G
+- **Konzentration:** Nein
+- **Effekt:** Du wählst eine Fläche aus Erde oder Schlamm, die du sehen kannst. Du kannst die Erde beeinflussen.
+- **Quellbuch:** XGE
+
+### Poison Spray / Gift versprühen
+- **Zauberschule:** Beschwörung
+- **Stufe:** 0
+- **Klassen:** Druide, Hexenmeister, Magier, Zauberer, Artificer
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 10 feet
+- **Dauer:** Sofort
+- **Komponenten:** V, G
+- **Konzentration:** Nein
+- **Effekt:** Du sprühst Giftgas in einen Kegel aus dir. Eine Kreatur in diesem Bereich muss einen Geschicklichkeitsrettungswurf machen.
+- **Upgrade:** Der Schaden steigt um 1d12 für jeden Stufenlevel über 0.
+- **Quellbuch:** PHB, SRD, FF2G
+
+### Prestidigitation / Taschenspielerei
+- **Zauberschule:** Verwandlung
+- **Stufe:** 0
+- **Klassen:** Barde, Hexenmeister, Magier, Zauberer, Artificer
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 10 feet
+- **Dauer:** Bis zu 1 Stunde
+- **Komponenten:** V, G
+- **Konzentration:** Nein
+- **Effekt:** Du führst kleine magische Effekte aus, wie Feuer entzünden, Gegenstände färben oder ähnliches.
+- **Quellbuch:** PHB, SRD, FF2G, DoSI
+
+### Produce Flame / Flammen erzeugen
+- **Zauberschule:** Beschwörung
+- **Stufe:** 0
+- **Klassen:** Druide
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** Selbst
+- **Dauer:** 10 Minuten
+- **Komponenten:** V, G
+- **Konzentration:** Nein
+- **Effekt:** Eine Flamme erscheint in deiner Hand. Die Flamme spendet helles Licht bis zu 10 Fuß.
+- **Upgrade:** Der Schaden steigt um 1d8 für jeden Stufenlevel über 0.
+- **Quellbuch:** PHB, SRD, FF2G
+
+### Primal Savagery / Urtümliche Wildheit
+- **Zauberschule:** Verwandlung
+- **Stufe:** 0
+- **Klassen:** Druide
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** Selbst
+- **Dauer:** Sofort
+- **Komponenten:** G
+- **Konzentration:** Nein
+- **Effekt:** Du schlägst mit Klauen oder Zähnen zu. Mache einen Nahkampf-Zauberangriff. Bei einem Treffer nimmt die Kreatur 1d6 Schaden.
+- **Upgrade:** Der Schaden steigt um 1d6 für jeden Stufenlevel über 0.
+- **Quellbuch:** XGE
+
+### Ray of Frost / Kältestrahl
+- **Zauberschule:** Hervorrufung
+- **Stufe:** 0
+- **Klassen:** Magier, Zauberer, Artificer
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 60 feet
+- **Dauer:** Sofort
+- **Komponenten:** V, G
+- **Konzentration:** Nein
+- **Effekt:** Ein Strahl aus frostiger Energie schießt auf eine Kreatur, die du sehen kannst. Mache einen Zaufernangriff. Bei einem Treffer nimmt die Kreatur 1d8 Kälteschaden.
+- **Upgrade:** Der Schaden steigt auf 2d8 (Stufe 5), 3d8 (Stufe 11) und 4d8 (Stufe 17).
+- **Quellbuch:** PHB, SRD, FF2G, DoSI
+
+### Resistance / Resistenz
+- **Zauberschule:** Bannzauber
+- **Stufe:** 0
+- **Klassen:** Druide, Kleriker, Artificer
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** Berührung
+- **Dauer:** Konzentration, bis zu 1 Minute
+- **Komponenten:** V, G, M (ein heiliges Symbol)
+- **Konzentration:** Ja
+- **Effekt:** Eine Kreatur, die du siehst, innerhalb der Reichweite erhält einen W4-Bonus zu einem nächsten Rettungswurf, den sie ausführt.
+- **Quellbuch:** PHB, SRD, FF2G
+
+### Sacred Flame / Heilige Flamme
+- **Zauberschule:** Hervorrufung
+- **Stufe:** 0
+- **Klassen:** Kleriker
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 60 feet
+- **Dauer:** Sofort
+- **Komponenten:** V, G
+- **Konzentration:** Nein
+- **Effekt:** Eine Kreatur, die du sehen kannst, innerhalb der Reichweite muss einen Geschicklichkeitsrettungswurf machen oder nimmt 1d8 Strahlungsschaden.
+- **Upgrade:** Der Schaden steigt um 1d8 für jeden Stufenlevel über 0.
+- **Quellbuch:** PHB, SRD, FF2G, DoSI
+
+### Shape Water / Wasser formen
+- **Zauberschule:** Verwandlung
+- **Stufe:** 0
+- **Klassen:** Druide, Magier, Zauberer
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 30 feet
+- **Dauer:** Sofort oder bis zu 1 Stunde
+- **Komponenten:** G
+- **Konzentration:** Nein
+- **Effekt:** Du beherrschst Wasser innerhalb deiner Reichweite. Du kannst das Wasser gestalten.
+- **Quellbuch:** XGE
+
+### Shocking Grasp / Schockgriff
+- **Zauberschule:** Hervorrufung
+- **Stufe:** 0
+- **Klassen:** Magier, Zauberer, Artificer
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** Berührung
+- **Dauer:** Sofort
+- **Komponenten:** V, G
+- **Konzentration:** Nein
+- **Effekt:** Du wirfst elektrische Energie ab. Mache einen Nahkampf-Zauberangriff. Bei einem Treffer nimmt die Kreatur 1d8 Blitzschaden.
+- **Upgrade:** Der Schaden steigt auf 2d8 (Stufe 5), 3d8 (Stufe 11) und 4d8 (Stufe 17).
+- **Quellbuch:** PHB, SRD, FF2G, DoSI
+
+### Shillelagh / Shillelagh
+- **Zauberschule:** Verwandlung
+- **Stufe:** 0
+- **Klassen:** Druide
+- **Zauberzeit:** 1 Bonus-Aktion
+- **Reichweite:** Berührung
+- **Dauer:** 1 Minute
+- **Komponenten:** V, G, M (ein Mistelzweig, eine Eichel und ein stabförmiger Ast)
+- **Konzentration:** Nein
+- **Effekt:** Einen Stab oder einen Knüppel, den du berührst, wird durch Zauberei für die Dauer des Zaubers zur perfekten Waffe.
+- **Quellbuch:** PHB, SRD, FF2G
+
+### Spare the Dying / Verschonung der Toten
+- **Zauberschule:** Nekromantie
+- **Stufe:** 0
+- **Klassen:** Kleriker, Artificer
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** Berührung
+- **Dauer:** Sofort
+- **Komponenten:** V, G
+- **Konzentration:** Nein
+- **Effekt:** Eine lebende Kreatur, die du berührst und die 0 Trefferpunkte hat, wird stabil.
+- **Quellbuch:** PHB, SRD, FF2G
+
+### Sword Burst / Schwertexplosion
+- **Zauberschule:** Beschwörung
+- **Stufe:** 0
+- **Klassen:** Hexenmeister, Magier, Zauberer, Artificer
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** Selbst (5 feet)
+- **Dauer:** Sofort
+- **Komponenten:** V
+- **Konzentration:** Nein
+- **Effekt:** Du bewirkst, dass Zauberblätter um dich herum in einem Umkreis von 5 Fuß herum auseinanderplatzen. Jede Kreatur in diesem Bereich muss einen Geschicklichkeitsrettungswurf machen.
+- **Upgrade:** Der Schaden steigt um 1d6 für jeden Stufenlevel über 0.
+- **Quellbuch:** TCoE, SCAG
+
+### Thaumaturgy / Thaumaturgie
+- **Zauberschule:** Verwandlung
+- **Stufe:** 0
+- **Klassen:** Kleriker
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 30 feet
+- **Dauer:** bis zu 1 Minute
+- **Komponenten:** V
+- **Konzentration:** Nein
+- **Effekt:** Du manifestierst ein Wunder der Göttlichkeit innerhalb von 30 Fuß von dir.
+- **Quellbuch:** PHB, SRD, FF2G, DoSI
+
+### Thunderclap / Donnerschlag
+- **Zauberschule:** Hervorrufung
+- **Stufe:** 0
+- **Klassen:** Barde, Druide, Hexenmeister, Magier, Zauberer, Artificer
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** Selbst (5 feet)
+- **Dauer:** Sofort
+- **Komponenten:** G
+- **Konzentration:** Nein
+- **Effekt:** Du erzeugst einen Donner, der in einem Umkreis von 5 Fuß um dich zu hören ist. Jede Kreatur in diesem Bereich muss einen Konstitutionsrettungswurf machen.
+- **Upgrade:** Der Schaden steigt um 1d6 für jeden Stufenlevel über 0.
+- **Quellbuch:** XGE
+
+### Thorn Whip / Dornenpeitsche
+- **Zauberschule:** Verwandlung
+- **Stufe:** 0
+- **Klassen:** Druide, Artificer
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 30 feet
+- **Dauer:** Sofort
+- **Komponenten:** V, G, M (eine Peitsche aus Dornen)
+- **Konzentration:** Nein
+- **Effekt:** Du erzeugst eine Peitsche aus Dornen an einem Ort in Reichweite. Du versuchst, eine Kreatur in Reichweite zu schlagen. Mache einen Zaufernangriff. Bei einem Treffer erleidet die Kreatur 1d6 Schnittschaden.
+- **Upgrade:** Der Schaden steigt um 1d6 für jeden Stufenlevel über 0.
+- **Quellbuch:** PHB
+
+### Toll the Dead / Totenläuten
+- **Zauberschule:** Nekromantie
+- **Stufe:** 0
+- **Klassen:** Hexenmeister, Kleriker, Magier
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 60 feet
+- **Dauer:** Sofort
+- **Komponenten:** V, G
+- **Konzentration:** Nein
+- **Effekt:** Du versuchst, eine Kreatur, die du sehen kannst, mit nekromantischen Schwingungen zum Ertönen zu bringen. Eine Kreatur, die du sehen kannst, innerhalb der Reichweite muss einen Weisheitsrettungswurf machen.
+- **Upgrade:** Der Schaden steigt für jeden Stufenlevel über 0.
+- **Quellbuch:** XGE
+
+### True Strike / Zielsicherer Schlag
+- **Zauberschule:** Erkenntniszauber
+- **Stufe:** 0
+- **Klassen:** Barde, Hexenmeister, Magier, Zauberer
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 30 feet
+- **Dauer:** Konzentration, bis zu 1 Runde
+- **Komponenten:** G
+- **Konzentration:** Ja
+- **Effekt:** Du weißt auf eine Kreatur, die du sehen kannst, innerhalb der Reichweite. Der nächste Angriff gegen die Kreatur vor dem Ende deines nächsten Zuges wird mit Vorteil geworfen.
+- **Quellbuch:** PHB, SRD, FF2G
+
+### Vicious Mockery / Gehässiger Spott
+- **Zauberschule:** Verzauberung
+- **Stufe:** 0
+- **Klassen:** Barde
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 60 feet
+- **Dauer:** Sofort
+- **Komponenten:** V
+- **Konzentration:** Nein
+- **Effekt:** Du wirfst einen magischen Hohn auf eine Kreatur, die du sehen kannst, innerhalb der Reichweite. Mache einen Zaufernangriff. Bei einem Treffer erleidet die Kreatur 1d4 Psychischen Schaden.
+- **Upgrade:** Der Schaden steigt um 1d4 für jeden Stufenlevel über 0.
+- **Quellbuch:** PHB, SRD, FF2G
+
+### Word of Radiance / Wort des Strahlens
+- **Zauberschule:** Hervorrufung
+- **Stufe:** 0
+- **Klassen:** Kleriker
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 30 feet
+- **Dauer:** Sofort
+- **Komponenten:** V, M (ein heiliges Symbol)
+- **Konzentration:** Nein
+- **Effekt:** Du sprichst ein heiliges Wort aus. Jede Kreatur in einer 5-Fuß-Sphäre muss einen Weisheitsrettungswurf machen.
+- **Upgrade:** Der Schaden steigt um 1d6 für jeden Stufenlevel über 0.
+- **Quellbuch:** XGE
