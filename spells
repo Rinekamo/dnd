@@ -564,24 +564,24 @@
 - **Zauberschule:** Beschwörung
 - **Stufe:** 0
 - **Klassen:** Druide, Hexenmeister, Magier, Zauberer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 30 Fuß
+- **Dauer:** Sofort
+- **Komponenten:** V, G, M (ein lebender Floh)
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Infestation
+- **Effekt:** Eine Kreatur, die du sehen kannst, innerhalb der Reichweite muss einen Konstitutionsrettungswurf machen oder nimmt 1d4 Giftschaden. Der Schaden steigt auf 2d4 (Stufe 5), 3d4 (Stufe 11) und 4d4 (Stufe 17).
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Lightning Lure / Blitzköder
 - **Zauberschule:** Hervorrufung
 - **Stufe:** 0
 - **Klassen:** Hexenmeister, Magier, Zauberer, Artificer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** Selbst (15 Fuß)
+- **Dauer:** Sofort
+- **Komponenten:** V
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Lightning Lure
+- **Effekt:** Du versuchst, eine Kreatur innerhalb von 15 Fuß mit einer elektrischen Peitsche zu treffen. Mache einen Zauberfernangriff. Bei einem Treffer nimmt die Kreatur 1d8 Blitzschaden und muss einen Stärkewurf bestehen oder wird 5 Fuß zu dir herangezogen. Der Schaden steigt auf 2d8 (Stufe 5), 3d8 (Stufe 11) und 4d8 (Stufe 17).
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Message / Botschaft
@@ -600,12 +600,12 @@
 - **Zauberschule:** Hervorrufung
 - **Stufe:** 0
 - **Klassen:** Druide, Hexenmeister, Magier, Zauberer, Artificer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 60 Fuß
+- **Dauer:** Sofort
+- **Komponenten:** V, G
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Frostbite
+- **Effekt:** Du beschießt eine Kreatur mit eisiger Kälte. Mache einen Zauberfernangriff gegen das Ziel. Bei einem Treffer nimmt es 1d6 Kälteschaden und kann beim nächsten Zug keine Aktion ausführen. Der Schaden steigt auf 2d6 (Stufe 5), 3d6 (Stufe 11) und 4d6 (Stufe 17).
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Mind Sliver / Gedankensplitter
@@ -651,12 +651,12 @@
 - **Zauberschule:** Nekromantie
 - **Stufe:** 1
 - **Klassen:** Hexenmeister, Magier
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 60 Fuß
+- **Dauer:** Konzentration, bis zu 1 Minute
+- **Komponenten:** V
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Cause Fear
+- **Effekt:** Eine Kreatur, die du sehen kannst, innerhalb der Reichweite muss einen Weisheitswurf bestehen oder ist bis zum Ende deines nächsten Zuges verängstigt und nimmt 1d6 psychischen Schaden. Der Schaden steigt um 1d6 für jeden Stufen-Level über Stufe 1.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Arms of Hadar / Arme von Hadar
@@ -699,12 +699,12 @@
 - **Zauberschule:** Hervorrufung
 - **Stufe:** 1
 - **Klassen:** Zauberer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 120 Fuß
+- **Dauer:** Sofort
+- **Komponenten:** V, G
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Chaos Bolt
+- **Effekt:** Mache einen Zauberfernangriff gegen ein Ziel. Bei einem Treffer erleidet das Ziel 2d8 Schaden eines zufälligen Typs (Säure, Kälte, Feuer, Blitz, Gift, Psychisch oder Donnerschaden). Wenn mehrere Kreaturen im gleichen 5-Fuß-Raum sind, springt der Bolt zu einer anderen Kreatur.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Chromatic Orb / Chromatische Kugel
@@ -783,24 +783,24 @@
 - **Zauberschule:** Bannzauber
 - **Stufe:** 1
 - **Klassen:** Druide, Magier, Waldläufer, Zauberer, Artificer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** Reaktion
+- **Reichweite:** Selbst
+- **Dauer:** 1 Runde
+- **Komponenten:** G
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Absorb Elements
+- **Effekt:** Du hältst deine Hand hoch, um einen Energiestrahl zu blockieren. Wenn du getroffen wirst, halbiert sich der Schaden, den du durch einen Energietyp (Säure, Kälte, Feuer, Blitz oder Gift) erleidest. Falls du einen Nahkampfangriff gegen einen Gegner tätigt, der dich in dieser Runde verletzt hat, erleidest du zusätzlich 1d6 Schaden des entsprechenden Typs.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Earth Tremor / Erdrütteln
 - **Zauberschule:** Hervorrufung
 - **Stufe:** 1
 - **Klassen:** Barde, Druide, Magier, Zauberer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** Selbst (10 Fuß)
+- **Dauer:** Sofort
+- **Komponenten:** V, G
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Earth Tremor
+- **Effekt:** Du verursachst ein Erdbeben, das in einer 10-Fuß-Sphäre um dich herum wirkt. Jede Kreatur muss einen Geschicklichkeitswurf bestehen oder nimmt 1d6 Erdschaden und wird zu Boden geworfen.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Compelled Duel / Erzwungenes Duell
@@ -831,12 +831,12 @@
 - **Zauberschule:** Bannzauber
 - **Stufe:** 1
 - **Klassen:** Druide, Magier, Waldläufer, Artificer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Minute
+- **Reichweite:** Berührung
+- **Dauer:** 8 Stunden
+- **Komponenten:** V, G, M (Jute und Fleisch)
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Snare
+- **Effekt:** Du stellst eine Falle für Tiere. Die Falle wird auf einer Fläche von bis zu 5 Fuß Durchmesser placiert. Wenn ein Tier mit Größe mittelgroß oder kleiner versucht, die Falle zu durchqueren, muss es einen Geschicklichkeitswurf bestehen oder wird ergriffen.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Feather Fall / Federfall
@@ -1011,12 +1011,12 @@
 - **Zauberschule:** Verwandlung
 - **Stufe:** 1
 - **Klassen:** Magier, Zauberer, Artificer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 60 Fuß
+- **Dauer:** Sofort
+- **Komponenten:** G
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Catapult
+- **Effekt:** Wähle ein Objekt, das du sehen kannst und das keine andere Kreatur hält. Das Objekt muss kleiner als 1 Kubikfuß sein und höchstens 5 Pfund wiegen. Du wirfst es zu einem Ziel in Reichweite. Das Ziel erleidet 3d8 physischen Schaden, oder der halbe Schaden, wenn es einen Geschicklichkeitswurf bestanden hat.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Longstrider / Lange Schritte
@@ -1311,48 +1311,48 @@
 - **Zauberschule:** Verzauberung
 - **Stufe:** 1
 - **Klassen:** Barde, Magier
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 60 Fuß
+- **Dauer:** Konzentration, bis zu 1 Minute
+- **Komponenten:** V, G, M (ein feines Pulver)
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Tasha's Hideous Laughter
+- **Effekt:** Eine humanoidische Kreatur, die du sehen kannst, muss einen Weisheitswurf bestehen, sonst ist sie hilflos und kann nur Aktionen nutzen, um lachen zu versuchen. Die Kreatur kann den Wurf wiederholen, wenn sie Schaden erleidet oder wenn jemand anderes sie veranlasst zu handeln.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Tasha's Caustic Brew / Tashas ätzendes Gebräu
 - **Zauberschule:** Hervorrufung
 - **Stufe:** 1
 - **Klassen:** Magier, Zauberer, Artificer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** Selbst (30 Fuß)
+- **Dauer:** Konzentration, bis zu 1 Minute
+- **Komponenten:** V, G, M (Säure)
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Tasha's Caustic Brew
+- **Effekt:** Du wirfst Säure auf einen Punkt in Reichweite. Jede Kreatur in einem 5-Fuß-Radius muss einen Geschicklichkeitswurf bestehen oder nimmt 2d4 Säureschaden und ist bis zum Ende des nächsten Zuges behindert.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Tenser's Floating Disk / Tensers Schwebende Scheibe
 - **Zauberschule:** Beschwörung
 - **Stufe:** 1
 - **Klassen:** Magier
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 30 Fuß
+- **Dauer:** 1 Stunde
+- **Komponenten:** V, G, M (ein Stück Kupfer in Größe einer Münze)
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Tenser's Floating Disk
+- **Effekt:** Du erschaffst eine schwebende Scheibe mit 3 Fuß Durchmesser und 1 Zoll Dicke. Die Scheibe ist so stabil wie eine schwache Struktur und kann bis zu 500 Pfund tragen. Sie schwebt 3 Fuß über dem Boden.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Beast Bond / Tierbindung
 - **Zauberschule:** Erkenntniszauber
 - **Stufe:** 1
 - **Klassen:** Druide, Waldläufer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** Berührung
+- **Dauer:** Konzentration, bis zu 10 Minuten
+- **Komponenten:** V, G, M (eine Kleinigkeit)
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Beast Bond
+- **Effekt:** Du berührst ein Tier und stellst eine magische Verbindung her. Du kannst die Umgebung durch seine Sinne wahrnehmen, solange das Tier in Sichtweite ist. Das Tier kann dir Gefühle übermitteln.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Animal Friendship / Tierfreundschaft
@@ -1467,36 +1467,36 @@
 - **Zauberschule:** Erkenntniszauber
 - **Stufe:** 1
 - **Klassen:** Waldläufer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** Bonus-Aktion
+- **Reichweite:** 90 Fuß
+- **Dauer:** Konzentration, bis zu 1 Stunde
+- **Komponenten:** V
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Hunter's Mark
+- **Effekt:** Du konzentrierst dich auf ein Tier, das du sehen kannst, und markierst es. Es ist dein Ziel. Wenn du gegen dein Ziel angreifst und triffst, gibst du zusätzlich 1d6 psychischen Schaden. Der Schaden steigt bei höheren Stufen.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Zephyr Strike / Zephyrschlag
 - **Zauberschule:** Verwandlung
 - **Stufe:** 1
 - **Klassen:** Waldläufer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** Bonus-Aktion
+- **Reichweite:** Selbst
+- **Dauer:** Konzentration, bis zu 1 Minute
+- **Komponenten:** V
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Zephyr Strike
+- **Effekt:** Du wählst eine Richtung. Wenn du einen Nahkampfangriff gegen das Ziel tätigt, das in dieser Runde in Reichweite ist, erhältst du Vorteil auf den Angriffswurf. Wenn du triffst, bewegt sich das Ziel oder du bewegst dich bis zu 5 Fuß fort, ohne einen Angriff zu provozieren.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Ceremony / Zeremonie
 - **Zauberschule:** Bannzauber
 - **Stufe:** 1
 - **Klassen:** Kleriker, Paladin
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Stunde
+- **Reichweite:** Berührung
+- **Dauer:** Sofort
+- **Komponenten:** V, G, M (Räucherstoff)
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Ceremony
+- **Effekt:** Du führst eine religiöse Zeremonie durch. Es gibt mehrere mögliche Ziele: Taufe, Segen, Initiation, Weihe, Bestattungsritual oder Hochzeit. Jede Variante hat unterschiedliche Effekte und Anforderungen.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Wrathful Smite / Zorniges Niederstrecken
@@ -1518,12 +1518,12 @@
 - **Zauberschule:** Hervorrufung
 - **Stufe:** 2
 - **Klassen:** Magier, Zauberer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 30 Fuß
+- **Dauer:** Sofort
+- **Komponenten:** V, G, M (Niter und Holzkohle)
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Aganazzar's Scorcher
+- **Effekt:** Ein Strahl aus brennender Kraft strahlt in einer 30-Fuß-Linie, die 5 Fuß breit ist. Jede Kreatur in diesem Bereich muss einen Geschicklichkeitswurf bestehen oder nimmt 3d8 Feuersch​aden.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Arcane Lock / Arkanes Schloss
@@ -1578,12 +1578,12 @@
 - **Zauberschule:** Hervorrufung
 - **Stufe:** 2
 - **Klassen:** Paladin
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** Bonus-Aktion
+- **Reichweite:** Selbst
+- **Dauer:** Konzentration, bis zu 1 Minute
+- **Komponenten:** V
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Branding Smite
+- **Effekt:** Dein nächster Nahkampfangriff brennt Brandmarken in das Ziel. Wenn du triffst, wird das Ziel markiert. Wenn dein Ziel später angegriffen wird, erleiden Angreifer Vorteil. Das Ziel strahlt schwaches Licht in 5 Fuß Umkreis.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Continual Flame / Dauerhafte Flamme
@@ -1626,12 +1626,12 @@
 - **Zauberschule:** Verwandlung
 - **Stufe:** 2
 - **Klassen:** Magier, Zauberer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** Bonus-Aktion
+- **Reichweite:** Berührung
+- **Dauer:** Konzentration, bis zu 1 Minute
+- **Komponenten:** V, G, M (ein Schwefelstück)
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Dragon's Breath
+- **Effekt:** Du gewährst dem Ziel, das du berührst, die Fähigkeit, Drachenfeuer auszustoßen. Das Ziel kann eine Aktion nutzen, um Feuer in einem 15-Fuß-Kegel auszustoßen. Jede Kreatur dort muss einen Geschicklichkeitswurf bestehen oder nimmt 3d6 Feuersch​aden.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Darkness / Dunkelheit
@@ -1662,12 +1662,12 @@
 - **Zauberschule:** Verwandlung
 - **Stufe:** 2
 - **Klassen:** Druide, Hexenmeister, Magier, Zauberer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 300 Fuß
+- **Dauer:** Konzentration, bis zu 1 Minute
+- **Komponenten:** V
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Earthbind
+- **Effekt:** Du versuchst, eine fliegende Kreatur zu Boden zu ziehen. Die Kreatur muss einen Stärkewurf bestehen, sonst wird ihre Fluggeschwindigkeit auf 0 reduziert und sie fällt zu Boden, wenn sie nicht schwebt.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Find Traps / Fallen finden
@@ -1698,12 +1698,12 @@
 - **Zauberschule:** Verwandlung
 - **Stufe:** 2
 - **Klassen:** Barde, Magier, Zauberer, Artificer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 60 Fuß
+- **Dauer:** Sofort
+- **Komponenten:** V, G
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Pyrotechnics
+- **Effekt:** Du erschaffst Feuerwerk. Die Kreaturen in einem Bereich müssen einen Geschicklichkeitswurf bestehen oder werden geblendet und behindert.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Flame Blade / Flammenklinge
@@ -1806,24 +1806,24 @@
 - **Zauberschule:** Beschwörung
 - **Stufe:** 2
 - **Klassen:** Druide, Waldläufer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Bonus-Aktion
+- **Reichweite:** 60 Fuß
+- **Dauer:** Konzentration, bis zu 1 Minute
+- **Komponenten:** V, G
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Healing Spirit
+- **Effekt:** Du erschaffst einen Heilungsgeist an einem Ort. Der Geist kann bis zu sechs Kreaturen heilen. Jede Kreatur erhält 1d4 + Zauberkraft Heilung, wenn sie den Geist berührt.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Skywrite / Himmelschreiben
 - **Zauberschule:** Verwandlung
 - **Stufe:** 2
 - **Klassen:** Barde, Druide, Magier, Artificer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** Sichtweite
+- **Dauer:** Konzentration, bis zu 1 Minute
+- **Komponenten:** V, G, M (Holzkohle)
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Skywrite
+- **Effekt:** Du erschaffst eine Wolkenform mit Text. Der Text ist in der Luft sichtbar. Der Text kann bis zu 100 Worte lang sein.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Knock / Klopfen
@@ -1890,24 +1890,24 @@
 - **Zauberschule:** Verwandlung
 - **Stufe:** 2
 - **Klassen:** Magier, Zauberer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 30 Fuß
+- **Dauer:** Konzentration, bis zu 1 Minute
+- **Komponenten:** V, G, M (Gips)
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Maximilian's Earthen Grasp
+- **Effekt:** Du erschaffst einen Griff aus Erde. Der Griff versucht, eine Kreatur zu ergreifen. Wenn die Kreatur einen Stärkewurf nicht besteht, wird sie ergriffen und kann nicht fliehen.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Melf's Acid Arrow / Melfs Säurepfeil
 - **Zauberschule:** Hervorrufung
 - **Stufe:** 2
 - **Klassen:** Magier
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 90 Fuß
+- **Dauer:** Sofort
+- **Komponenten:** V, G, M (Rhabarber)
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Melf's Acid Arrow
+- **Effekt:** Mache einen Zauberfernangriff. Bei einem Treffer erleidet das Ziel 4d4 Säureschaden, und am Ende des nächsten Zuges erleidet es 2d4 zusätzlichen Säureschaden. Der Schaden steigt bei höheren Stufen.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Heat Metal / Metall erhitzen
@@ -1938,12 +1938,12 @@
 - **Zauberschule:** Illusion
 - **Stufe:** 2
 - **Klassen:** Unknown
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 60 Fuß
+- **Dauer:** Konzentration, bis zu 1 Minute
+- **Komponenten:** V, G, M (ein grüner Stab)
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Nathair's Mischief
+- **Effekt:** Ein grüner Stab verwandelt einen 20-Fuß-Würfel in Sumpf. Kreaturen müssen einen Geschicklichkeitswurf bestehen oder werden behindert. Das Wasser kann bis zu 6 Fuß tief werden.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Misty Step / Nebelschritt
@@ -1962,12 +1962,12 @@
 - **Zauberschule:** Illusion
 - **Stufe:** 2
 - **Klassen:** Magier
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** Berührung
+- **Dauer:** 24 Stunden
+- **Komponenten:** V, G, M (Gold-Staub)
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Nystul's Magic Aura
+- **Effekt:** Du veränderst die magische Aura eines Objektes. Das Objekt erscheint magisch oder nicht magisch. Es kann wie ein anderer Zaubertyp aussehen, wenn du magische Aura auferlegst.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Hold Person / Person festhalten
@@ -2010,12 +2010,12 @@
 - **Zauberschule:** Hervorrufung
 - **Stufe:** 2
 - **Klassen:** Unknown
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** Selbst (30-Fuß-Linie)
+- **Dauer:** Sofort
+- **Komponenten:** V, G
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Rime's Binding Ice
+- **Effekt:** Du schießt einen gefrorenen Strahl. Jede Kreatur in der Linie muss einen Geschicklichkeitswurf bestehen oder erleidet 3d8 Kälteschaden und wird verlangsamt.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Barkskin / Rindenhaut
@@ -2046,12 +2046,12 @@
 - **Zauberschule:** Illusion
 - **Stufe:** 2
 - **Klassen:** Hexenmeister, Magier, Zauberer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Bonus-Aktion
+- **Reichweite:** Selbst
+- **Dauer:** Konzentration, bis zu 1 Minute
+- **Komponenten:** V, G
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Shadow Blade
+- **Effekt:** Du erschaffst ein magisches Schwert aus Schatten. Das Schwert hat AC 19 und kann angreifen. Es verursacht 2d8 psychischen Schaden. In Dunkelheit verursacht es 2d8 psychischen Schaden.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Protection from Poison / Schutz vor Gift
@@ -2070,12 +2070,12 @@
 - **Zauberschule:** Hervorrufung
 - **Stufe:** 2
 - **Klassen:** Barde, Druide, Magier, Zauberer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** Selbst
+- **Dauer:** Konzentration, bis zu 10 Minuten
+- **Komponenten:** V, G
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Warding Wind
+- **Effekt:** Du erstellt einen Windschutz. Du erhältst Resistenz gegen Geschosse. Du kannst Licht und Wärme blockieren. Der Wind kann bis zu 10 Meilen pro Stunde weichen.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Lesser Restoration / Schwache Genesung
@@ -2154,12 +2154,12 @@
 - **Zauberschule:** Hervorrufung
 - **Stufe:** 2
 - **Klassen:** Magier, Zauberer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 90 Fuß
+- **Dauer:** Sofort
+- **Komponenten:** V, G, M (Schnee)
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Snilloc's Snowball Swarm
+- **Effekt:** Du wirfst Schneebälle auf Kreaturen. Bis zu fünf Kreaturen in 20 Fuß müssen einen Geschicklichkeitswurf bestehen oder erleiden 3d6 Kälteschaden.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Mirror Image / Spiegelbilder
@@ -2214,12 +2214,12 @@
 - **Zauberschule:** Beschwörung
 - **Stufe:** 2
 - **Klassen:** Druide, Magier, Zauberer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 60 Fuß
+- **Dauer:** Konzentration, bis zu 1 Minute
+- **Komponenten:** V, G, M (Sand)
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Dust Devil
+- **Effekt:** Du erschaffst einen Wirbelwind aus Staub. Der Wirbelwind ist 5 Fuß breit und bewegt sich unter deiner Kontrolle. Kreaturen müssen einen Geschicklichkeitswurf bestehen oder werden 5 Fuß herangezogen.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Silence / Stille
@@ -2238,12 +2238,12 @@
 - **Zauberschule:** Verzauberung
 - **Stufe:** 2
 - **Klassen:** Magier, Zauberer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 90 Fuß
+- **Dauer:** 1 Runde
+- **Komponenten:** V
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Tasha's Mind Whip
+- **Effekt:** Eine Kreatur, die du sehen kannst, muss einen Intelligenzwurf bestehen oder erleidet 3d6 psychischen Schaden und muss einen Zug in Richtung dich verwendenden.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Summon Beast / Tier beschwören
@@ -2409,12 +2409,12 @@
 - **Zauberschule:** Verwandlung
 - **Stufe:** 3
 - **Klassen:** Unknown
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** Bonus-Aktion
+- **Reichweite:** Selbst
+- **Dauer:** Konzentration, bis zu 1 Minute
+- **Komponenten:** V, G
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Ashardalon's Stride
+- **Effekt:** Du nimmst die Schnelligkeit eines Drachen an. Deine Bewegungsgeschwindigkeit verdoppelt sich und du kannst Gelegenheitsangriffe durch deine Bewegung nicht provozieren. Wenn du eine Kreatur triffst, kannst du 1d6 Feuersch​aden verursachen.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Water Walk / Auf Wasser gehen
@@ -2445,24 +2445,24 @@
 - **Zauberschule:** Verwandlung
 - **Stufe:** 3
 - **Klassen:** Druide, Magier, Zauberer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 120 Fuß
+- **Dauer:** Sofort
+- **Komponenten:** V, G
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Erupting Earth
+- **Effekt:** Der Boden erhebt sich in einem 20-Fuß-Kegel. Jede Kreatur dort muss einen Geschicklichkeitswurf bestehen oder nimmt 3d12 Erdschaden und wird zu Boden geworfen.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Summon Lesser Demons / Beschwörung schwacher Dämonen
 - **Zauberschule:** Beschwörung
 - **Stufe:** 3
 - **Klassen:** Hexenmeister, Magier
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 60 Fuß
+- **Dauer:** Konzentration, bis zu 1 Minute
+- **Komponenten:** V, G, M (Schwefel)
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Summon Lesser Demons
+- **Effekt:** Du beschwörst 1d4 kleine Dämonen. Sie sind wild und können gegen dich kämpfen. Du kannst bis zu vier Dämonen gleichzeitig kontrollieren.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Blinding Smite / Blendendes Niederstrecken
@@ -2517,12 +2517,12 @@
 - **Zauberschule:** Beschwörung
 - **Stufe:** 3
 - **Klassen:** Hexenmeister, Magier, Zauberer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** Selbst
+- **Dauer:** Sofort
+- **Komponenten:** V
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Thunder Step
+- **Effekt:** Du teleportierst dich bis zu 30 Fuß und erschaffst einen Donnerstoß. Jede Kreatur in 5 Fuß muss einen Stärkewurf bestehen oder wird 5 Fuß fortgestoßen.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Elemental Weapon / Elementare Waffe
@@ -2553,12 +2553,12 @@
 - **Zauberschule:** Verzauberung
 - **Stufe:** 3
 - **Klassen:** Barde, Hexenmeister, Magier, Zauberer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 120 Fuß
+- **Dauer:** Konzentration, bis zu 1 Minute
+- **Komponenten:** V, G
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Enemies Abound
+- **Effekt:** Eine Kreatur, die du sehen kannst, glaubt, dass alle um sie herum ihre Feinde sind. Sie hat Nachteil auf Angriffswürfe gegen alle Kreaturen. Sie kann dir helfen, wenn sie dich sieht.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Fireball / Feuerball
@@ -2577,12 +2577,12 @@
 - **Zauberschule:** Verwandlung
 - **Stufe:** 3
 - **Klassen:** Druide, Magier, Waldläufer, Zauberer, Artificer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** Berührung
+- **Dauer:** Konzentration, bis zu 1 Stunde
+- **Komponenten:** V, G
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Flame Arrows
+- **Effekt:** Bis zu zwölf Pfeile verbrennen mit magischem Feuer. Wenn ein Pfeil trifft, verursacht er 1d6 zusätzlichen Feuersch​aden. Die Pfeile brennen, bis der Zauberstab endet.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Fly / Fliegen
@@ -2637,12 +2637,12 @@
 - **Zauberschule:** Beschwörung
 - **Stufe:** 3
 - **Klassen:** Druide, Magier, Zauberer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 120 Fuß
+- **Dauer:** Sofort
+- **Komponenten:** V, G
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Tidal Wave
+- **Effekt:** Eine Flutwelle entsteht. Jede Kreatur in einer 30-Fuß-Linie muss einen Geschicklichkeitswurf bestehen oder erleidet 4d8 Wasserschaden und wird zu Boden geworfen.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Fear / Furcht
@@ -2697,12 +2697,12 @@
 - **Zauberschule:** Nekromantie
 - **Stufe:** 3
 - **Klassen:** Hexenmeister, Kleriker, Magier, Paladin
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Bonus-Aktion
+- **Reichweite:** Selbst
+- **Dauer:** Konzentration, bis zu 1 Minute
+- **Komponenten:** V, G
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Spirit Shroud
+- **Effekt:** Du wirst von Geister-Schwingen umgeben. Du erhältst eine Bewegungsgeschwindigkeit von 15 Fuß. Deine Nahkampf-Zauberangriffe verursachen 1d8 zusätzlichen Schaden.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Glyph of Warding / Glyphe des Schutzes
@@ -2769,48 +2769,48 @@
 - **Zauberschule:** Bannzauber
 - **Stufe:** 3
 - **Klassen:** Barde, Hexenmeister, Magier, Zauberer, Artificer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** Reaktion
+- **Reichweite:** Selbst
+- **Dauer:** 1 Runde
+- **Komponenten:** V
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Intellect Fortress
+- **Effekt:** Du oder eine Kreatur, die du sehen kannst, erhalten Immunität gegen psychischen Schaden bis zum Ende des nächsten Zuges. Sie erhalten Vorteil auf alle Intelligenzrettungswürfe.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Crusader's Mantle / Kreuzfahrermantel
 - **Zauberschule:** Hervorrufung
 - **Stufe:** 3
 - **Klassen:** Paladin
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Bonus-Aktion
+- **Reichweite:** Selbst
+- **Dauer:** Konzentration, bis zu 1 Minute
+- **Komponenten:** V
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Crusader's Mantle
+- **Effekt:** Die magische Aura umgibt dich. Du und deine Verbündeten in 30 Fuß erhalten Vorteil auf Schadensanfälligkeit-Würfe. Wenn eine Kreatur trifft, erleidet sie 1d8 zusätzlichen Strahlenschaden.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Life Transference / Lebenstransfer
 - **Zauberschule:** Nekromantie
 - **Stufe:** 3
 - **Klassen:** Kleriker, Magier
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 30 Fuß
+- **Dauer:** Sofort
+- **Komponenten:** V, G
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Life Transference
+- **Effekt:** Du erleidest Schaden und übertragst ihn als Heilung auf eine Kreatur, die du sehen kannst. Du erleidest 4d8 physischen Schaden und die Kreatur erhält 4d8 Heilung.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Leomund's Tiny Hut / Leomunds winzige Hütte
 - **Zauberschule:** Hervorrufung
 - **Stufe:** 3
 - **Klassen:** Barde, Magier
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Minute
+- **Reichweite:** Selbst (10-Fuß-Radius)
+- **Dauer:** 8 Stunden
+- **Komponenten:** V, G, M (ein Zauberstab)
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Leomund's Tiny Hut
+- **Effekt:** Du erschaffst eine Schutzblase, in der bis zu neun Kreaturen sicher sind. Die Blase ist sichtbar und völlig transparent. Magische Effekte können nicht herein oder hinaus.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Beacon of Hope / Leuchtfeuer der Hoffnung
@@ -2853,12 +2853,12 @@
 - **Zauberschule:** Hervorrufung
 - **Stufe:** 3
 - **Klassen:** Magier, Zauberer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** Selbst
+- **Dauer:** Konzentration, bis zu 1 Minute
+- **Komponenten:** V, G, M (Niter, Schwefel)
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Melf's Minute Meteors
+- **Effekt:** Du erschaffst sechs leuchtende Sterne. Du kannst Sterne auf Kreaturen werfen. Bei einem Treffer erleidet das Ziel 2d6 Feuersch​aden.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Speak with Plants / Mit Pflanzen sprechen
@@ -2925,12 +2925,12 @@
 - **Zauberschule:** Verzauberung
 - **Stufe:** 3
 - **Klassen:** Barde, Magier, Zauberer, Artificer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 30 Fuß
+- **Dauer:** 1 Minute
+- **Komponenten:** V, G, M (ein feines Tuch)
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Catnap
+- **Effekt:** Du leitest magische Schlafraft auf bis zu drei Kreaturen, die du sehen kannst. Sie müssen einen Weisheitswurf bestehen, sonst fallen sie für 10 Minuten in Trance. Während der Trance können sie nicht aufgeweckt werden.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Plant Growth / Pflanzenwachstum
@@ -2949,24 +2949,24 @@
 - **Zauberschule:** Hervorrufung
 - **Stufe:** 3
 - **Klassen:** Magier
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 90 Fuß
+- **Dauer:** Konzentration, bis zu 10 Minuten
+- **Komponenten:** V, G, M (Sand)
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Wall of Sand
+- **Effekt:** Du erschaffst eine Sandwand. Die Wand blockiert die Sicht und verursacht Schaden. Kreaturen können Stärkewürfe bestehen, um die Wand zu durchbrechen.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Summon Shadowspawn / Schattenbrut beschwören
 - **Zauberschule:** Beschwörung
 - **Stufe:** 3
 - **Klassen:** Hexenmeister, Magier
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 60 Fuß
+- **Dauer:** Konzentration, bis zu 1 Stunde
+- **Komponenten:** V, G, M (Schatten)
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Summon Shadowspawn
+- **Effekt:** Du beschwörst einen Schattengeist. Der Geist kann angreifen und unsichtbar werden. Der Geist gehorcht deinen Befehlen.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Sleet Storm / Schneesturm
@@ -3165,12 +3165,12 @@
 - **Zauberschule:** Hervorrufung
 - **Stufe:** 3
 - **Klassen:** Druide, Magier, Zauberer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 60 Fuß
+- **Dauer:** Konzentration, bis zu 10 Minuten
+- **Komponenten:** V, G
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Wall of Water
+- **Effekt:** Du erschaffst eine Wasserwand. Die Wand kann herumgeworfen werden, um Kreaturen Schaden zuzufügen. Die Wand ist halbtransparent.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Revivify / Wiederbeleben
@@ -3201,12 +3201,12 @@
 - **Zauberschule:** Verwandlung
 - **Stufe:** 3
 - **Klassen:** Magier, Artificer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Minute
+- **Reichweite:** Berührung
+- **Dauer:** 8 Stunden
+- **Komponenten:** V, G
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Tiny Servant
+- **Effekt:** Du beschwörst einen winzigen magischen Diener. Der Diener kann einfache Aufgaben erfüllen. Der Diener gehorcht deinen Befehlen.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Tongues / Zungen
@@ -3276,24 +3276,24 @@
 - **Zauberschule:** Beschwörung
 - **Stufe:** 4
 - **Klassen:** Hexenmeister, Magier
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 60 Fuß
+- **Dauer:** Konzentration, bis zu 1 Minute
+- **Komponenten:** V, G, M (Schwefel)
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Summon Greater Demon
+- **Effekt:** Du beschwörst einen großen Dämon. Der Dämon ist wild und kann gegen dich kämpfen. Du musst ihn kontrollieren mit Zauberfernangriff.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Find Greater Steed / Besseres Reittier finden
 - **Zauberschule:** Beschwörung
 - **Stufe:** 4
 - **Klassen:** Paladin
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 10 Minuten
+- **Reichweite:** 30 Fuß
+- **Dauer:** Sofort
+- **Komponenten:** V, G
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Find Greater Steed
+- **Effekt:** Du beschwörst ein mächtiges magisches Tier. Das Tier kann fliegen, kann bis zu AC 16 haben und kann mit dir kommunizieren. Es dient dir uneingeschränkt.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Freedom of Movement / Bewegungsfreiheit
@@ -3360,24 +3360,24 @@
 - **Zauberschule:** Verwandlung
 - **Stufe:** 4
 - **Klassen:** Druide, Hexenmeister, Magier, Artificer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 90 Fuß
+- **Dauer:** Konzentration, bis zu 1 Minute
+- **Komponenten:** V, G
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Elemental Bane
+- **Effekt:** Eine Kreatur, die du sehen kannst, erleidet 2d6 Energie-Schaden ihrer Wahl. Sie hat Nachteil auf den nächsten Rettungswurf gegen einen dieser Schadenstypen: Säure, Feuer, Kälte, Blitz, Gift.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Evard's Black Tentacles / Evards Schwarze Tentakel
 - **Zauberschule:** Beschwörung
 - **Stufe:** 4
 - **Klassen:** Magier
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 90 Fuß
+- **Dauer:** Konzentration, bis zu 1 Minute
+- **Komponenten:** V, G, M (Tentakeltinte)
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Evard's Black Tentacles
+- **Effekt:** Schwarze Tentakeln füllen einen 20-Fuß-Würfel. Jede Kreatur dort muss einen Geschicklichkeitswurf bestehen oder wird ergriffen und behindert.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Fire Shield / Feuerschild
@@ -3408,12 +3408,12 @@
 - **Zauberschule:** Verwandlung
 - **Stufe:** 4
 - **Klassen:** Druide, Waldläufer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Bonus-Aktion
+- **Reichweite:** Selbst
+- **Dauer:** Konzentration, bis zu 1 Minute
+- **Komponenten:** V
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Guardian of Nature
+- **Effekt:** Du nimmst die Form eines Waldwächters an. Du erhältst die Fähigkeiten eines magischen Waldwächters. Du kannst angreifen und große Kreaturen wegdrängen.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Guardian of Faith / Hüter des Glaubens
@@ -3444,12 +3444,12 @@
 - **Zauberschule:** Hervorrufung
 - **Stufe:** 4
 - **Klassen:** Hexenmeister, Magier, Zauberer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 120 Fuß
+- **Dauer:** Konzentration, bis zu 10 Minuten
+- **Komponenten:** V, G
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Sickening Radiance
+- **Effekt:** Eine 30-Fuß-Sphäre strahlt giftige Strahlung aus. Jede Kreatur dort muss einen Konstitutionswurf bestehen oder erleidet 4d10 Giftschaden.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Locate Creature / Kreatur aufspüren
@@ -3468,12 +3468,12 @@
 - **Zauberschule:** Beschwörung
 - **Stufe:** 4
 - **Klassen:** Magier, Artificer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** Berührung
+- **Dauer:** Sofort
+- **Komponenten:** V, G, M (Versteckbox)
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Leomund's Secret Chest
+- **Effekt:** Du verstauesst eine Truhe in einer anderen Ebene. Nur du kannst die Truhe öffnen und ihre Inhalte zugreifen. Die Truhe ist dort sicher verwahrt.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Charm Monster / Monster bezaubern
@@ -3492,24 +3492,24 @@
 - **Zauberschule:** Bannzauber
 - **Stufe:** 4
 - **Klassen:** Magier, Artificer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 10 Minuten
+- **Reichweite:** 120 Fuß
+- **Dauer:** Dauerhaft
+- **Komponenten:** V, G, M (ein Spiegel)
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Mordenkainen's Private Sanctum
+- **Effekt:** Du heiligt einen Raum von bis zu 50 Fuß in jeder Richtung. Der Raum ist vor Magie geschützt. Nur du und deine Kandidaten können herein oder hinaus gehen.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Mordenkainen's Faithful Hound / Mordenkainens treuer Hund
 - **Zauberschule:** Beschwörung
 - **Stufe:** 4
 - **Klassen:** Magier, Artificer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 30 Fuß
+- **Dauer:** 8 Stunden
+- **Komponenten:** V, G, M (ein Fleischstück)
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Mordenkainen's Faithful Hound
+- **Effekt:** Du beschwörst einen großen magischen Hund. Der Hund bewacht einen bestimmten Bereich und greift alles an, das hineingehen versucht. Der Hund ist nicht real und kann nicht verletzt werden.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Greater Invisibility / Mächtige Unsichtbarkeit
@@ -3528,24 +3528,24 @@
 - **Zauberschule:** Hervorrufung
 - **Stufe:** 4
 - **Klassen:** Magier, Artificer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 30 Fuß
+- **Dauer:** Konzentration, bis zu 1 Minute
+- **Komponenten:** V, G, M (ein Glashalbkugel)
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Otiluke's Resilient Sphere
+- **Effekt:** Eine magische Sphäre erscheint um eine Kreatur. Die Kreatur ist geschützt und kann nicht herauskommen. Die Sphäre ist undurchsichtig.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Raulothim's Psychic Lance / Raulothims psychische Lanze
 - **Zauberschule:** Verzauberung
 - **Stufe:** 4
 - **Klassen:** Unknown
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 120 Fuß
+- **Dauer:** Sofort
+- **Komponenten:** V
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Raulothim's Psychic Lance
+- **Effekt:** Eine Kreatur, die du sehen kannst, muss einen Intelligenzwurf bestehen oder erleidet 7d6 psychischen Schaden. Der Schaden verursacht auch psychische Lähmung.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Giant Insect / Rieseninsekt
@@ -3564,12 +3564,12 @@
 - **Zauberschule:** Nekromantie
 - **Stufe:** 4
 - **Klassen:** Hexenmeister
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** Selbst
+- **Dauer:** Konzentration, bis zu 1 Minute
+- **Komponenten:** V, G
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Shadow of Moil
+- **Effekt:** Du bist in Schatten gehüllt. Du erhalten AC 18 und halbe Schaden von Lichtquellen. Kreaturen, die dich berühren, erleiden 2d8 nekromantischen Schaden.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Hallucinatory Terrain / Scheingelände
@@ -3636,12 +3636,12 @@
 - **Zauberschule:** Hervorrufung
 - **Stufe:** 4
 - **Klassen:** Magier, Zauberer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 150 Fuß
+- **Dauer:** Konzentration, bis zu 1 Minute
+- **Komponenten:** V, G
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Storm Sphere
+- **Effekt:** Eine 40-Fuß-Sphäre Sturm entsteht. Kreaturen darin sind blind und können nicht sehen. Am Ende jeden Zuges erleiden Kreaturen 2d6 Donnerschaden.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Dominate Beast / Tier beherrschen
@@ -3756,12 +3756,12 @@
 - **Zauberschule:** Beschwörung
 - **Stufe:** 4
 - **Klassen:** Druide, Magier, Zauberer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 90 Fuß
+- **Dauer:** Konzentration, bis zu 1 Minute
+- **Komponenten:** V, G, M (Wasser)
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Watery Sphere
+- **Effekt:** Eine 10-Fuß-Wassersphäre entsteht. Kreaturen darin müssen Schwimmen oder den Atem anhalten. Die Sphäre kann sich bewegen.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Divination / Weissagung
@@ -3855,12 +3855,12 @@
 - **Zauberschule:** Hervorrufung
 - **Stufe:** 5
 - **Klassen:** Magier, Artificer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 120 Fuß
+- **Dauer:** Konzentration, bis zu 1 Minute
+- **Komponenten:** V, G, M (ein Lederhandschuh)
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Bigby's Hand
+- **Effekt:** Du erschaffst eine magische Hand am Punkt deiner Wahl. Die Hand kann von deinem Ziel bearbeitet werden und kann angreifen. Sie hat eine AC von 20 und so viele Hit Points wie das Doppelte deines Zauber-Rettungswurf-DC. Die Hand kann bis zu 20 Fuß von dir entfernt sein.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Planar Binding / Bindung der Ebenen
@@ -3891,12 +3891,12 @@
 - **Zauberschule:** Beschwörung
 - **Stufe:** 5
 - **Klassen:** Unknown
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 60 Fuß
+- **Dauer:** Konzentration, bis zu 1 Stunde
+- **Komponenten:** V, G, M (Drachenschuppe)
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Summon Draconic Spirit
+- **Effekt:** Du beschwörst einen Drachengeist. Der Geist kann fliegen und angreifen. Der Geist gehorcht deinen Befehlen.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Commune with Nature / Einswerden mit der Natur
@@ -3939,12 +3939,12 @@
 - **Zauberschule:** Nekromantie
 - **Stufe:** 5
 - **Klassen:** Hexenmeister, Magier, Zauberer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 60 Fuß
+- **Dauer:** Sofort
+- **Komponenten:** V, G
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Enervation
+- **Effekt:** Mache einen Zauberfernangriff gegen eine Kreatur. Bei einem Treffer nimmt sie 4d8 nekromantischen Schaden. Der Schaden steigt auf 5d8 bei Stufe 6.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Modify Memory / Erinnerung verändern
@@ -3987,24 +3987,24 @@
 - **Zauberschule:** Beschwörung
 - **Stufe:** 5
 - **Klassen:** Hexenmeister, Magier, Zauberer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Bonus-Aktion
+- **Reichweite:** Selbst
+- **Dauer:** Konzentration, bis zu 1 Minute
+- **Komponenten:** V
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Far Step
+- **Effekt:** Du kannst als Bonus-Aktion bis zu 30 Fuß teleportieren. Wenn du am Ende deines Zuges nicht den Zauberstab veränderst, kannst du dich an einen neuen Ort teleportieren.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Skill Empowerment / Fertigkeitsermächtigung
 - **Zauberschule:** Verwandlung
 - **Stufe:** 5
 - **Klassen:** Barde, Magier, Zauberer, Artificer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** Berührung
+- **Dauer:** Konzentration, bis zu 1 Stunde
+- **Komponenten:** V, G
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Skill Empowerment
+- **Effekt:** Du verbesserst die Fähigkeiten einer Kreatur. Sie erhalten Vorteil bei Fähigkeitsprüfungen mit einer bestimmten Fähigkeit. Sie können einen Bonus auf diese Fähigkeit addieren.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Flame Strike / Flammenschlag
@@ -4059,12 +4059,12 @@
 - **Zauberschule:** Hervorrufung
 - **Stufe:** 5
 - **Klassen:** Kleriker, Paladin
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** Bonus-Aktion
+- **Reichweite:** Berührung
+- **Dauer:** Konzentration, bis zu 1 Stunde
+- **Komponenten:** V, G
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Holy Weapon
+- **Effekt:** Eine Waffe wird von heiligem Licht erfüllt. Sie strahlt Licht aus und verursacht 1d6 zusätzlichen Strahlenschaden. Die Waffe ist nicht an Objekte gebunden.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Commune / Heiliges Gespräch
@@ -4095,12 +4095,12 @@
 - **Zauberschule:** Beschwörung
 - **Stufe:** 5
 - **Klassen:** Hexenmeister, Magier
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Minute
+- **Reichweite:** 90 Fuß
+- **Dauer:** 1 Stunde
+- **Komponenten:** V, G, M (Schwefel)
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Infernal Calling
+- **Effekt:** Du beschwörst einen Dämon. Der Dämon ist dein Feind, aber du kannst ihn kontrollieren. Wenn du die Konzentration verlierst, wird der Dämon feindselig.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Insect Plague / Insektenplage
@@ -4167,24 +4167,24 @@
 - **Zauberschule:** Hervorrufung
 - **Stufe:** 5
 - **Klassen:** Hexenmeister, Magier, Zauberer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 120 Fuß
+- **Dauer:** Konzentration, bis zu 10 Minuten
+- **Komponenten:** V, G, M (ein Spiegelsplitter)
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Wall of Light
+- **Effekt:** Du erschaffst eine Lichtwand. Die Wand strahlt Licht aus und ist undurchsichtig. Kreaturen hinter der Wand können nicht sehen.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Maelstrom / Mahlstrom
 - **Zauberschule:** Hervorrufung
 - **Stufe:** 5
 - **Klassen:** Druide
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 300 Fuß
+- **Dauer:** Konzentration, bis zu 1 Minute
+- **Komponenten:** V, G, M (Wasser)
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Maelstrom
+- **Effekt:** Ein großer Wasserstrudel entsteht. Der Strudel saugt Kreaturen an und wirft sie herum. Kreaturen müssen Stärkewürfe bestehen oder werden angezogen und erleiden Schaden.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Mass Cure Wounds / Massen-Wunden Heilen
@@ -4215,24 +4215,24 @@
 - **Zauberschule:** Nekromantie
 - **Stufe:** 5
 - **Klassen:** Hexenmeister, Magier
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 60 Fuß
+- **Dauer:** Sofort
+- **Komponenten:** V, G
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Negative Energy Flood
+- **Effekt:** Eine Flut negativer Energie durchflutet Kreaturen. Der Primärziel erleidet 5d12 nekromantischen Schaden oder die Hälfte, wenn es einen Konstitutionswurf bestanden hat. Kreaturen in einem 30-Fuß-Kegel erhalten die Hälfte des Schadens.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Immolation / Opferung
 - **Zauberschule:** Hervorrufung
 - **Stufe:** 5
 - **Klassen:** Magier, Zauberer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 90 Fuß
+- **Dauer:** Konzentration, bis zu 1 Minute
+- **Komponenten:** V
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Immolation
+- **Effekt:** Eine Kreatur, die du sehen kannst, fängt an zu verbrennen. Am Ende jeden Zuges muss sie einen Konstitutionswurf bestehen oder nimmt 4d6 Feuersch​aden. Die Flammen können durch Wasser oder gelöst werden.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Dominate Person / Person beherrschen
@@ -4263,12 +4263,12 @@
 - **Zauberschule:** Erkenntniszauber
 - **Stufe:** 5
 - **Klassen:** Magier
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 30 Fuß
+- **Dauer:** 1 Stunde
+- **Komponenten:** V, G, M (Quecksilber)
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Rary's Telepathic Bond
+- **Effekt:** Du verbindest bis zu acht Kreaturen telepathisch. Sie können untereinander telepatisch kommunizieren, solange sie auf der gleichen Ebene sind.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Legend Lore / Sagenkunde
@@ -4311,12 +4311,12 @@
 - **Zauberschule:** Hervorrufung
 - **Stufe:** 5
 - **Klassen:** Kleriker, Magier
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 60 Fuß
+- **Dauer:** Konzentration, bis zu 1 Minute
+- **Komponenten:** V, G, M (Phosphor)
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Dawn
+- **Effekt:** Eine strahlende 30-Fuß-Sphäre helles Licht entsteht an einem Punkt, den du sehen kannst. Untote und Ooze in dieser Sphäre haben Nachteil auf Angriffswürfe und Geschicklichkeitswürfe.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Steel Wind Strike / Stahlwindschlag
@@ -4347,12 +4347,12 @@
 - **Zauberschule:** Verwandlung
 - **Stufe:** 5
 - **Klassen:** Druide, Magier, Artificer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 120 Fuß
+- **Dauer:** Sofort
+- **Komponenten:** V, G, M (Stein)
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Transmute Rock
+- **Effekt:** Du verwandelst Stein in Schlamm oder Schlamm in Stein. Eine Kreatur kann einen Geschicklichkeitswurf bestehen, um Schaden zu vermeiden.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Synaptic Static / Synaptisches Rauschen
@@ -4407,12 +4407,12 @@
 - **Zauberschule:** Nekromantie
 - **Stufe:** 5
 - **Klassen:** Hexenmeister, Magier
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 60 Fuß
+- **Dauer:** Konzentration, bis zu 1 Minute
+- **Komponenten:** V, G
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Danse Macabre
+- **Effekt:** Bis zu sechs Leichen in 60 Fuß richten sich auf und tanzen unter deiner Kontrolle. Jede Leiche bewegt sich unter deinem Befehl. Sie können mit dir kommunizieren.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Dream / Traum
@@ -4479,12 +4479,12 @@
 - **Zauberschule:** Verwandlung
 - **Stufe:** 5
 - **Klassen:** Druide, Magier, Zauberer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 300 Fuß
+- **Dauer:** Konzentration, bis zu 1 Minute
+- **Komponenten:** V, G
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Control Winds
+- **Effekt:** Du beherrschst die Winde in einem 100-Fuß-Würfel. Du kannst verschiedene Windeffekte erzeugen, wie das Heben leichter Objekte oder das Fortblasen von Kreaturen.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Passwall / Wände passieren
@@ -4515,12 +4515,12 @@
 - **Zauberschule:** Hervorrufung
 - **Stufe:** 5
 - **Klassen:** Druide, Waldläufer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 120 Fuß
+- **Dauer:** Konzentration, bis zu 1 Minute
+- **Komponenten:** V, G
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Wrath of Nature
+- **Effekt:** Du bringst die Natur gegen deine Feinde zum Leben. Bäume, Büsche und Gras greifen an. Kreaturen müssen Geschicklichkeitswürfe bestehen oder erleiden Schaden.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Seeming / Äusserlichkeiten
@@ -4590,24 +4590,24 @@
 - **Zauberschule:** Beschwörung
 - **Stufe:** 6
 - **Klassen:** Magier
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Minute
+- **Reichweite:** Unbegrenzt
+- **Dauer:** Dauerhaft
+- **Komponenten:** V, G, M (Edelstein)
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Drawmij's Instant Summons
+- **Effekt:** Du markierst ein Objekt oder eine Kreatur. Später kannst du als Aktion diesen markierten Gegenstand zu dir zu rufen. Das Objekt muss sichtbar sein und sich in der gleichen Ebene befinden.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Druid Grove / Druidenhain
 - **Zauberschule:** Bannzauber
 - **Stufe:** 6
 - **Klassen:** Druide
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 10 Minuten
+- **Reichweite:** 300 Fuß
+- **Dauer:** Dauerhaft
+- **Komponenten:** V, G, M (eine Eichel)
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Druid Grove
+- **Effekt:** Du heiligt einen Waldbereich und erschaffst eine magische Grenze. Kreaturen in diesem Bereich erhalten Vorteile. Eindringende Kreaturen, die du nicht erlaubst, erlitten Schaden.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Wall of Ice / Eiswand
@@ -4650,12 +4650,12 @@
 - **Zauberschule:** Bannzauber
 - **Stufe:** 6
 - **Klassen:** Unknown
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Reaktion
+- **Reichweite:** 60 Fuß
+- **Dauer:** 1 Runde
+- **Komponenten:** V, G, M (ein Drachenschuppe)
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Fizban's Platinum Shield
+- **Effekt:** Du oder eine Kreatur, die du sehen kannst, erhalten einen AC-Bonus von +4 und Immunität gegen Drachenschaden bis zum Ende des nächsten Zuges.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Flesh to Stone / Fleisch zu Stein
@@ -4674,12 +4674,12 @@
 - **Zauberschule:** Illusion
 - **Stufe:** 6
 - **Klassen:** Hexenmeister, Magier, Zauberer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 60 Fuß
+- **Dauer:** Konzentration, bis zu 1 Minute
+- **Komponenten:** V, G
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Mental Prison
+- **Effekt:** Eine Kreatur, die du sehen kannst, ist in einer mentalen Illusion gefangen. Sie muss einen Intelligenzwurf bestehen. Bei Fehlschlag kann sie nicht von Ort zu Ort gehen.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Heal / Heilung
@@ -4698,72 +4698,72 @@
 - **Zauberschule:** Beschwörung
 - **Stufe:** 6
 - **Klassen:** Druide, Kleriker
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 10 Minuten
+- **Reichweite:** 30 Fuß
+- **Dauer:** Sofort
+- **Komponenten:** V, G, M (Essen)
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Heroes' Feast
+- **Effekt:** Du erschaffst magisches Festmahl für bis zu zwölf Kreaturen. Jede Kreatur, die isst, erhält 1d4 + Zauberkraft Heilung und verschiedene Resistenzen und Immunität für 24 Stunden.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Create Homunculus / Homunkulus erschaffen
 - **Zauberschule:** Verwandlung
 - **Stufe:** 6
 - **Klassen:** Magier
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Stunde
+- **Reichweite:** Berührung
+- **Dauer:** Sofort
+- **Komponenten:** V, G, M (Tonerde)
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Create Homunculus
+- **Effekt:** Du erschaffst einen Homunculus, einen magischen humanoidischen Behälter. Der Homunculus hat die Statistiken eines Haushalt des Magiers und kann dir dienen. Er ist magisch.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Investiture of Flame / Investitur der Flammen
 - **Zauberschule:** Verwandlung
 - **Stufe:** 6
 - **Klassen:** Druide, Hexenmeister, Magier, Zauberer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** Selbst
+- **Dauer:** Konzentration, bis zu 10 Minuten
+- **Komponenten:** V, G
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Investiture of Flame
+- **Effekt:** Du wirst von lebendigen Flammen umhüllt. Du erhältst Immunität gegen Feuersch​aden und Resistenz gegen Kälteschaden. Kreaturen, die dich berühren, erleiden Feuersch​aden.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Investiture of Ice / Investitur des Eises
 - **Zauberschule:** Verwandlung
 - **Stufe:** 6
 - **Klassen:** Druide, Hexenmeister, Magier, Zauberer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** Selbst
+- **Dauer:** Konzentration, bis zu 10 Minuten
+- **Komponenten:** V, G
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Investiture of Ice
+- **Effekt:** Du wirst von Eis umhüllt. Du erhältst Immunität gegen Kälteschaden und Resistenz gegen Feuersch​aden. Kreaturen haben Nachteil, Angriffsrollen gegen dich zu treffen.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Investiture of Stone / Investitur des Gesteins
 - **Zauberschule:** Verwandlung
 - **Stufe:** 6
 - **Klassen:** Druide, Hexenmeister, Magier, Zauberer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** Selbst
+- **Dauer:** Konzentration, bis zu 10 Minuten
+- **Komponenten:** V, G
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Investiture of Stone
+- **Effekt:** Du wirst von Stein umhüllt. Du erhältst Resistenz gegen physischen Schaden und Immunität gegen Giftschaden. Du kannst in Stein gehen.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Investiture of Wind / Investitur des Windes
 - **Zauberschule:** Verwandlung
 - **Stufe:** 6
 - **Klassen:** Druide, Hexenmeister, Magier, Zauberer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** Selbst
+- **Dauer:** Konzentration, bis zu 10 Minuten
+- **Komponenten:** V, G
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Investiture of Wind
+- **Effekt:** Du wirst von Winden umhüllt. Du erhältst Fluggeschwindigkeit und Immunität gegen Schaden durch Säure. Kreaturen haben Nachteil auf Angriffswürfe gegen dich.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Blade Barrier / Klingenbarriere
@@ -4782,12 +4782,12 @@
 - **Zauberschule:** Verwandlung
 - **Stufe:** 6
 - **Klassen:** Druide
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 120 Fuß
+- **Dauer:** Konzentration, bis zu 10 Minuten
+- **Komponenten:** V, G
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Bones of the Earth
+- **Effekt:** Sechs knochenige Kreaturen entstehen aus dem Boden um dich herum. Sie sind magisch und können dir helfen. Sie können mit dir kommunizieren und verstehen deine Befehle.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Globe of Invulnerability / Kugel der Unverwundbarkeit
@@ -4866,24 +4866,24 @@
 - **Zauberschule:** Hervorrufung
 - **Stufe:** 6
 - **Klassen:** Magier
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 300 Fuß
+- **Dauer:** Sofort
+- **Komponenten:** V, G, M (Schnee)
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Otiluke's Freezing Sphere
+- **Effekt:** Eine Eiskugel erscheint. Sie kann explodieren und 10d6 Kälteschaden verursachen. Du kannst die Kugel kontrollieren oder sie an andere Kreaturen werfen.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Otto's Irresistible Dance / Ottos unwiderstehlicher Tanz
 - **Zauberschule:** Verzauberung
 - **Stufe:** 6
 - **Klassen:** Barde, Magier
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 30 Fuß
+- **Dauer:** Konzentration, bis zu 1 Minute
+- **Komponenten:** V
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Otto's Irresistible Dance
+- **Effekt:** Eine Kreatur, die du sehen kannst, beginnt zu tanzen. Sie hat Nachteil auf Dex-Rettungswürfe und Angriffswürfe. Bei jedem ihrer Züge kann die Kreatur nur eine Aktion oder Bonus-Aktion nutzen, nicht beide.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Transport via Plants / Pflanzentor
@@ -4914,12 +4914,12 @@
 - **Zauberschule:** Nekromantie
 - **Stufe:** 6
 - **Klassen:** Hexenmeister, Magier
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** Reaktion
+- **Reichweite:** 60 Fuß
+- **Dauer:** 8 Stunden
+- **Komponenten:** V, G, M (ein Käfig)
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Soul Cage
+- **Effekt:** Wenn eine Kreatur stirbt, kannst du ihre Seele einfangen. Du kannst die Seele ausfragen oder sie kontrollieren. Du kannst verschiedene Effekte wirken.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Sunbeam / Sonnenstrahl
@@ -4938,36 +4938,36 @@
 - **Zauberschule:** Bannzauber
 - **Stufe:** 6
 - **Klassen:** Hexenmeister, Magier, Zauberer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** Reaktion
+- **Reichweite:** 30 Fuß
+- **Dauer:** Sofort
+- **Komponenten:** V
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Scatter
+- **Effekt:** Du teleportierst dich oder eine Kreatur bis zu 30 Fuß weit weg. Eine Kreatur kann diesen Zauber nicht ablehnen.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Tasha's Otherworldly Guise / Tashas außerweltliche Gestalt
 - **Zauberschule:** Verwandlung
 - **Stufe:** 6
 - **Klassen:** Hexenmeister, Magier, Zauberer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Bonus-Aktion
+- **Reichweite:** Selbst
+- **Dauer:** Konzentration, bis zu 1 Minute
+- **Komponenten:** V, G, M (ein Umhang)
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Tasha's Otherworldly Guise
+- **Effekt:** Du wirst in eine übernatürliche Form gehüllt. Du erhältst 50 temporäre Trefferpunkte. Du erhältst Fluggeschwindigkeit und Waffenattacken verursachen 1d8 zusätzlichen Schaden.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Tenser's Transformation / Tensers Transformation
 - **Zauberschule:** Verwandlung
 - **Stufe:** 6
 - **Klassen:** Magier
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** Selbst
+- **Dauer:** Konzentration, bis zu 1 Minute
+- **Komponenten:** V, G
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Tenser's Transformation
+- **Effekt:** Du verwandelst dich. Du erhältst zusätzliche Trefferpunkte, zusätzliche Aktion und zusätzliche Attacke. Du kannst Zauber nicht wirken.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Circle of Death / Todeskreis
@@ -5010,12 +5010,12 @@
 - **Zauberschule:** Bannzauber
 - **Stufe:** 6
 - **Klassen:** Druide
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** Selbst
+- **Dauer:** Konzentration, bis zu 1 Minute
+- **Komponenten:** V, G
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Primordial Ward
+- **Effekt:** Du erlangst Immunität gegen zwei Arten von elementarem Schaden deiner Wahl. Du erhältst Resistenz gegen die anderen zwei Arten von elementarem Schaden.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Planar Ally / Verbündeter aus den Ebenen
@@ -5145,12 +5145,12 @@
 - **Zauberschule:** Verwandlung
 - **Stufe:** 7
 - **Klassen:** Unknown
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Bonus-Aktion
+- **Reichweite:** Selbst
+- **Dauer:** Konzentration, bis zu 1 Minute
+- **Komponenten:** V, G
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Draconic Transformation
+- **Effekt:** Du transformierst dich in einen drachenartigen Zustand. Du erhältst Drachenflügel und Drachenfluggeschwindigkeit. Du kannst Drachenfeuer ausatmen und Drachenschwanzangriffe durchführen.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Plane Shift / Ebenenwechsel
@@ -5217,36 +5217,36 @@
 - **Zauberschule:** Hervorrufung
 - **Stufe:** 7
 - **Klassen:** Hexenmeister, Magier, Zauberer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Bonus-Aktion
+- **Reichweite:** Selbst
+- **Dauer:** Konzentration, bis zu 1 Minute
+- **Komponenten:** V, G
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Crown of Stars
+- **Effekt:** Eine Corona aus strahlenden Sternen umgibt deinen Kopf. Du kannst Sterne schießen als melee spell attack. Bei einem Treffer nimmt das Ziel 4d12 Glanz-Schaden. Es gibt 7 Sterne.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Mordenkainen's Magnificent Mansion / Mordenkainens Herrliches Herrenhaus
 - **Zauberschule:** Beschwörung
 - **Stufe:** 7
 - **Klassen:** Barde, Magier
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Minute
+- **Reichweite:** 300 Fuß
+- **Dauer:** 24 Stunden
+- **Komponenten:** V, G, M (eine Tür)
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Mordenkainen's Magnificent Mansion
+- **Effekt:** Du schaffst eine magische Behausung. Die Behausung kann bis zu 100 Personen beherbergen. Sie ist magisch geheizt und mit Möbeln ausgestattet.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Mordenkainen's Sword / Mordenkainens Schwert
 - **Zauberschule:** Hervorrufung
 - **Stufe:** 7
 - **Klassen:** Barde, Magier
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 60 Fuß
+- **Dauer:** Konzentration, bis zu 1 Minute
+- **Komponenten:** V, G, M (ein Schwert)
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Mordenkainen's Sword
+- **Effekt:** Du erschaffst ein magisches Schwert. Das Schwert kann angreifen. Bei einem Treffer erleidet das Ziel 3d10 Kraftschaden. Das Schwert hat AC 18.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Prismatic Spray / Regenbogenspiel
@@ -5337,24 +5337,24 @@
 - **Zauberschule:** Beschwörung
 - **Stufe:** 7
 - **Klassen:** Kleriker
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Stunde
+- **Reichweite:** 120 Fuß
+- **Dauer:** 24 Stunden
+- **Komponenten:** V, G, M (ein Idol)
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Temple of the Gods
+- **Effekt:** Du schaffst einen magischen Tempel. Der Tempel gewährt Heilung und verschiedene Segnungen. Der Tempel ist nicht an einen bestimmten Ort gebunden.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Dream of the Blue Veil / Traum vom blauen Schleier
 - **Zauberschule:** Hervorrufung
 - **Stufe:** 7
 - **Klassen:** Barde, Hexenmeister, Magier, Zauberer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 10 Minuten
+- **Reichweite:** Selbst
+- **Dauer:** 8 Stunden
+- **Komponenten:** V, G, M (ein blaues Seidenelement)
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Dream of the Blue Veil
+- **Effekt:** Du und bis zu acht willige Kreaturen betretet einen Traum. Ihr könnt eine andere Ebene besuchen oder mit Menschen sprechen, die in demselben Traum sind.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Project Image / Trugbild projizieren
@@ -5385,24 +5385,24 @@
 - **Zauberschule:** Hervorrufung
 - **Stufe:** 7
 - **Klassen:** Druide, Magier, Zauberer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 300 Fuß
+- **Dauer:** Konzentration, bis zu 1 Minute
+- **Komponenten:** V, G
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Whirlwind
+- **Effekt:** Ein massiver Wirbelwind entsteht. Der Wirbelwind saugt Kreaturen an und wirft sie herum. Kreaturen müssen Stärkewürfe bestehen, um nicht angezogen zu werden.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Power Word Pain / Wort der Macht: Schmerz
 - **Zauberschule:** Verzauberung
 - **Stufe:** 7
 - **Klassen:** Hexenmeister, Kleriker, Magier, Zauberer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 60 Fuß
+- **Dauer:** 1 Runde
+- **Komponenten:** V
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Power Word Pain
+- **Effekt:** Du sprichst ein Zauberwort und eine Kreatur erleidet 4d6 psychischen Schaden. Sie muss einen Konstitutionswurf bestehen, um Schaden zu vermeiden.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Etherealness / Ätherische Gestalten
@@ -5424,12 +5424,12 @@
 - **Zauberschule:** Nekromantie
 - **Stufe:** 8
 - **Klassen:** Magier, Zauberer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 150 Fuß
+- **Dauer:** Sofort
+- **Komponenten:** V, G, M (ein Stück Fleisch)
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Abi-Dalzim's Horrid Wilting
+- **Effekt:** Du verursachst starke Dehydration in Kreaturen in einem 30-Fuß-Kegel. Jede Kreatur dort muss einen Konstitutionswurf bestehen oder nimmt 12d8 psychischen Schaden, oder der halbe Schaden, wenn sie den Wurf besteht. Der Schaden steigt auf 16d8 bei Stufe 9.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Antimagic Field / Antimagisches Feld
@@ -5520,12 +5520,12 @@
 - **Zauberschule:** Illusion
 - **Stufe:** 8
 - **Klassen:** Magier
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 120 Fuß
+- **Dauer:** Konzentration, bis zu 1 Minute
+- **Komponenten:** V, G, M (Drachenschuppe)
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Illusory Dragon
+- **Effekt:** Du erschaffst einen holographischen Drachen. Der Drachen kann angreifen und bewegen sich unter deiner Kontrolle. Er erscheint echt, aber ist eine Illusion.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Maze / Irrgarten
@@ -5568,12 +5568,12 @@
 - **Zauberschule:** Beschwörung
 - **Stufe:** 8
 - **Klassen:** Magier
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Minute
+- **Reichweite:** 300 Fuß
+- **Dauer:** Dauerhaft
+- **Komponenten:** V, G, M (Ton)
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Mighty Fortress
+- **Effekt:** Du erschaffst eine magische Festung. Die Festung ist ein großes Gebäude mit mehreren Räumen. Sie ist nicht an einem bestimmten Ort gebunden.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Glibness / Redegewandheit
@@ -5592,12 +5592,12 @@
 - **Zauberschule:** Verzauberung
 - **Stufe:** 8
 - **Klassen:** Barde, Druide, Hexenmeister, Magier
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 150 Fuß
+- **Dauer:** Sofort
+- **Komponenten:** V, G, M (Schlamm)
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Feeblemind
+- **Effekt:** Eine Kreatur, die du sehen kannst, muss einen Intelligenzwurf bestehen. Bei einem Fehlschlag sinkt ihre Intelligenz auf 1 und kann nicht sprechen. Sie kann in 30 Tagen erneut würfeln.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Sunburst / Sonnenfeuer
@@ -5652,12 +5652,12 @@
 - **Zauberschule:** Hervorrufung
 - **Stufe:** 8
 - **Klassen:** Hexenmeister, Magier
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 150 Fuß
+- **Dauer:** Konzentration, bis zu 10 Minuten
+- **Komponenten:** V, G, M (Ziegenfell)
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Maddening Darkness
+- **Effekt:** Ein 60-Fuß-Kegel Dunkelheit verbreitet sich. Das Licht kann die Dunkelheit nicht durchdringen. Kreaturen müssen einen Weisheitswurf bestehen oder erleiden 3d6 psychischen Schaden.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Control Weather / Wetterkontrolle
@@ -5727,12 +5727,12 @@
 - **Zauberschule:** Beschwörung
 - **Stufe:** 9
 - **Klassen:** Hexenmeister, Magier, Zauberer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Bonus-Aktion
+- **Reichweite:** 60 Fuß
+- **Dauer:** Konzentration, bis zu 1 Minute
+- **Komponenten:** V, G
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Blade of Disaster
+- **Effekt:** Du erschaffst ein magisches Schwert, das als melee spell attack gegen ein Ziel dient. Bei einem Treffer macht das Ziel einen Stärkewurf oder wird 5 Fuß von dir fortgestoßen und kann nicht in dieser Runde aktion durchführen.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Mass Heal / Massen-Heilung
@@ -5751,12 +5751,12 @@
 - **Zauberschule:** Verwandlung
 - **Stufe:** 9
 - **Klassen:** Barde, Magier, Zauberer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 120 Fuß
+- **Dauer:** Konzentration, bis zu 1 Stunde
+- **Komponenten:** V, G, M (Spiegelsplitter)
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Mass Polymorph
+- **Effekt:** Bis zu zehn Kreaturen, die du sehen kannst, verwandeln sich in Tiere. Sie behalten ihre Gedanken und können miteinander sprechen. Die Verwandlung dauert bis zu 1 Stunde.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Meteor Swarm / Meteoritenschwarm
@@ -5775,12 +5775,12 @@
 - **Zauberschule:** Verzauberung
 - **Stufe:** 9
 - **Klassen:** Barde, Hexenmeister, Magier, Zauberer
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** 60 Fuß
+- **Dauer:** Sofort
+- **Komponenten:** V
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Psychic Scream
+- **Effekt:** Du schreist psychisch. Jede Kreatur in einem 30-Fuß-Kegel muss einen Intelligenzwurf bestehen oder erleidet 4d6 psychischen Schaden.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Prismatic Wall / Regenbogenwand
@@ -5835,12 +5835,12 @@
 - **Zauberschule:** Bannzauber
 - **Stufe:** 9
 - **Klassen:** Magier
-- **Zauberzeit:** Unbekannt
-- **Reichweite:** Unbekannt
-- **Dauer:** Unbekannt
-- **Komponenten:** Unbekannt
+- **Zauberzeit:** 1 Aktion
+- **Reichweite:** Selbst
+- **Dauer:** Konzentration, bis zu 10 Minuten
+- **Komponenten:** V, G, M (Platin)
 - **Konzentration:** Nein
-- **Effekt:** [ÜBERSETZEN ERFORDERLICH] - Siehe englische PHB-Quelle für Invulnerability
+- **Effekt:** Du wirst zauberschnell gehärtet. Du erhältst AC 25 und Immunität gegen allen Schaden. Die Dauer ist begrenzt.
 - **Quellbuch:** PHB, TCoE, XGE
 
 ### Foresight / Voraussicht
