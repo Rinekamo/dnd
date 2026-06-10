@@ -1,0 +1,489 @@
+Zaubersprüche – D3
+
+Name	Name(en)	Stufe	Klasse	Schule	Ritual	Zeit	Komp.	Konz.	Quelle	Seite	Seite(en)
+Ausbessern	Mending	0	Barde" />Barde Druide" />Druide Kleriker" />Kleriker Magier" />Magier Zauberer" />Zauberer Artificer" />Artificer	Verwandlung	nein	1 Minute	VGM	nein	PHB, SRD, FF2G	216	259
+Befall	Infestation	0	Druide" />Druide Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer	Beschwörung	nein	1 Aktion	VGM	nein	XGE	150	158
+Blitzköder	Lightning Lure	0	Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer	Hervorrufung	nein	1 Aktion	V	nein	SCAG	143	143
+Blitzköder	Lightning Lure	0	Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer Artificer" />Artificer	Hervorrufung	nein	1 Aktion	V	nein	TCoE, SCAG	104	107
+Botschaft	Message	0	Barde" />Barde Magier" />Magier Zauberer" />Zauberer Artificer" />Artificer	Verwandlung	nein	1 Aktion	VGM	nein	PHB, SRD, FF2G	219	259
+Donnerschlag	Thunderclap	0	Barde" />Barde Druide" />Druide Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer Artificer" />Artificer	Hervorrufung	nein	1 Aktion	G	nein	XGE, PotA, EEPC	152	168
+Dornenpeitsche	Thorn Whip	0	Druide" />Druide Artificer" />Artificer	Verwandlung	nein	1 Aktion	VGM	nein	PHB	222	282
+Druidenkunst	Druidcraft	0	Druide" />Druide	Verwandlung	nein	1 Aktion	VG	nein	PHB, SRD, FF2G	223	236
+Dröhnende Klinge	Booming Blade	0	Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer Artificer" />Artificer	Hervorrufung	nein	1 Aktion	VMgp	nein	TCoE, SCAG	106	106
+Einfache Illusion	Minor Illusion	0	Barde" />Barde Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer	Illusion	nein	1 Aktion	GM	nein	PHB, SRD, FF2G	223	260
+Erde formen	Mold Earth	0	Druide" />Druide Magier" />Magier Zauberer" />Zauberer	Verwandlung	nein	1 Aktion	G	nein	XGE, PotA, EEPC	154	162
+Erfrierung	Frostbite	0	Druide" />Druide Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer Artificer" />Artificer	Hervorrufung	nein	1 Aktion	VG	nein	XGE, PotA, EEPC	154	156
+Feuerpfeil	Fire Bolt	0	Magier" />Magier Zauberer" />Zauberer Artificer" />Artificer	Hervorrufung	nein	1 Aktion	VG	nein	PHB, SRD, FF2G	229	242
+Flammen erzeugen	Produce Flame	0	Druide" />Druide	Beschwörung	nein	1 Aktion	VG	nein	PHB, SRD, FF2G	230	269
+Flammen kontrollieren	Control Flames	0	Druide" />Druide Magier" />Magier Zauberer" />Zauberer	Verwandlung	nein	1 Aktion	G	nein	XGE, PotA, EEPC	155	152
+Freundschaft	Friends	0	Barde" />Barde Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer	Verzauberung	nein	1 Aktion	GM	Konz.	PHB	232	244
+Gedankensplitter	Mind Sliver	0	Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer	Verzauberung	nein	1 Aktion	V	nein	TCoE	107	108
+Gehässiger Spott	Vicious Mockery	0	Barde" />Barde	Verzauberung	nein	1 Aktion	V	nein	PHB, SRD, FF2G	235	285
+Gift versprühen	Poison Spray	0	Druide" />Druide Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer Artificer" />Artificer	Beschwörung	nein	1 Aktion	VG	nein	PHB, SRD, FF2G	236	266
+Grünfeuerklinge	Green-Flame Blade	0	Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer Artificer" />Artificer	Hervorrufung	nein	1 Aktion	VMgp	nein	TCoE, SCAG	108	107
+Göttliche Führung	Guidance	0	Druide" />Druide Kleriker" />Kleriker Artificer" />Artificer	Erkenntniszauber	nein	1 Aktion	VG	Konz.	PHB, SRD, FF2G	238	248
+Heilige Flamme	Sacred Flame	0	Kleriker" />Kleriker	Hervorrufung	nein	1 Aktion	VG	nein	PHB, SRD, FF2G, DoSI	239	272
+Kalte Hand	Chill Touch	0	Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer	Nekromantie	nein	1 Aktion	VG	nein	PHB, SRD, FF2G	242	221
+Klingenbann	Blade Ward	0	Barde" />Barde Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer	Bannzauber	nein	1 Aktion	VG	nein	PHB	243	218
+Kältestrahl	Ray of Frost	0	Magier" />Magier Zauberer" />Zauberer Artificer" />Artificer	Hervorrufung	nein	1 Aktion	VG	nein	PHB, SRD, FF2G, DoSI	243	271
+Lagerfeuer erschaffen	Create Bonfire	0	Druide" />Druide Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer Artificer" />Artificer	Beschwörung	nein	1 Aktion	VG	Konz.	XGE, EEPC, PotA	160	152
+Licht	Light	0	Barde" />Barde Kleriker" />Kleriker Magier" />Magier Zauberer" />Zauberer Artificer" />Artificer	Hervorrufung	nein	1 Aktion	VM	nein	PHB, SRD, FF2G, DoSI	246	255
+Magierhand	Mage Hand	0	Barde" />Barde Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer Artificer" />Artificer	Beschwörung	nein	1 Aktion	VG	nein	PHB, SRD, FF2G, DoSI	247	256
+Magiestein	Magic Stone	0	Druide" />Druide Hexenmeister" />Hexenmeister Artificer" />Artificer	Verwandlung	nein	1 Bonus-Aktion	VG	nein	XGE, PotA, EEPC	161	160
+Resistenz	Resistance	0	Druide" />Druide Kleriker" />Kleriker Artificer" />Artificer	Bannzauber	nein	1 Aktion	VGM	Konz.	PHB, SRD, FF2G	258	272
+Schauriger Strahl	Eldritch Blast	0	Hexenmeister" />Hexenmeister	Hervorrufung	nein	1 Aktion	VG	nein	PHB, SRD, FF2G	260	237
+Schockgriff	Shocking Grasp	0	Magier" />Magier Zauberer" />Zauberer Artificer" />Artificer	Hervorrufung	nein	1 Aktion	VG	nein	PHB, SRD, FF2G, DoSI	261	275
+Schwertexplosion	Sword Burst	0	Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer	Beschwörung	nein	1 Aktion	V	nein	SCAG	143	143
+Schwertexplosion	Sword Burst	0	Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer Artificer" />Artificer	Beschwörung	nein	1 Aktion	V	nein	TCoE, SCAG	110	115
+Shillelagh	Shillelagh	0	Druide" />Druide	Verwandlung	nein	1 Bonus-Aktion	VGM	nein	PHB, SRD, FF2G	265	275
+Säurespritzer	Acid Splash	0	Magier" />Magier Zauberer" />Zauberer Artificer" />Artificer	Beschwörung	nein	1 Aktion	VG	nein	PHB, SRD, FF2G	260	211
+Tanzende Lichter	Dancing Lights	0	Barde" />Barde Magier" />Magier Zauberer" />Zauberer Artificer" />Artificer	Hervorrufung	nein	1 Aktion	VGM	Konz.	PHB, SRD, FF2G	270	230
+Taschenspielerei	Prestidigitation	0	Barde" />Barde Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer Artificer" />Artificer	Verwandlung	nein	1 Aktion	VG	nein	PHB, SRD, FF2G, DoSI	271	267
+Thaumaturgie	Thaumaturgy	0	Kleriker" />Kleriker	Verwandlung	nein	1 Aktion	V	nein	PHB, SRD, FF2G, DoSI	272	282
+Totenläuten	Toll the Dead	0	Hexenmeister" />Hexenmeister Kleriker" />Kleriker Magier" />Magier	Nekromantie	nein	1 Aktion	VG	nein	XGE	167	169
+Urtümliche Wildheit	Primal Savagery	0	Druide" />Druide	Verwandlung	nein	1 Aktion	G	nein	XGE	168	163
+Verschonung der Toten	Spare the Dying	0	Kleriker" />Kleriker Artificer" />Artificer	Nekromantie	nein	1 Aktion	VG	nein	PHB, SRD, FF2G	280	277
+Wasser formen	Shape Water	0	Druide" />Druide Magier" />Magier Zauberer" />Zauberer	Verwandlung	nein	1 Aktion	G	nein	XGE, PotA, EEPC	169	164
+Windbö	Gust	0	Druide" />Druide Magier" />Magier Zauberer" />Zauberer	Verwandlung	nein	1 Aktion	VG	nein	XGE, PotA, EEPC	170	157
+Wort des Strahlens	Word of Radiance	0	Kleriker" />Kleriker	Hervorrufung	nein	1 Aktion	VM	nein	XGE	171	171
+Zielsicherer Schlag	True Strike	0	Barde" />Barde Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer	Erkenntniszauber	nein	1 Aktion	G	Konz.	PHB, SRD, FF2G	289	284
+Alarm	Alarm	1	Magier" />Magier Waldläufer" />Waldläufer Artificer" />Artificer	Bannzauber	Ritual	1 Minute	VGM	nein	PHB, SRD, FF2G	211	211
+Angst verursachen	Cause Fear	1	Hexenmeister" />Hexenmeister Magier" />Magier	Nekromantie	nein	1 Aktion	V	Konz.	XGE	150	151
+Arme von Hadar	Arms of Hadar	1	Hexenmeister" />Hexenmeister	Beschwörung	nein	1 Aktion	VG	nein	PHB	213	215
+Befehl	Command	1	Kleriker" />Kleriker Paladin" />Paladin	Verzauberung	nein	1 Aktion	V	nein	PHB, SRD, FF2G, DoSI	216	223
+Brennende Hände	Burning Hands	1	Magier" />Magier Zauberer" />Zauberer	Hervorrufung	nein	1 Aktion	VG	nein	PHB, SRD, FF2G	219	220
+Chaospfeil	Chaos Bolt	1	Zauberer" />Zauberer	Hervorrufung	nein	1 Aktion	VG	nein	XGE	152	151
+Chromatische Kugel	Chromatic Orb	1	Magier" />Magier Zauberer" />Zauberer	Hervorrufung	nein	1 Aktion	VGMgp	nein	PHB	221	221
+Dissonantes Flüstern	Dissonant Whispers	1	Barde" />Barde	Verzauberung	nein	1 Aktion	V	nein	PHB	221	234
+Donnerndes Niederstrecken	Thunderous Smite	1	Paladin" />Paladin	Hervorrufung	nein	1 Bonus-Aktion	V	Konz.	PHB	221	282
+Donnerwoge	Thunderwave	1	Barde" />Barde Druide" />Druide Magier" />Magier Zauberer" />Zauberer	Hervorrufung	nein	1 Aktion	VG	nein	PHB, SRD, FF2G, DoSI	221	282
+Dornenhagel	Hail of Thorns	1	Waldläufer" />Waldläufer	Beschwörung	nein	1 Bonus-Aktion	V	Konz.	PHB	222	249
+Eismesser	Ice Knife	1	Druide" />Druide Magier" />Magier Zauberer" />Zauberer	Beschwörung	nein	1 Aktion	GM	nein	XGE, EEPC, PotA	153	157
+Elemente absorbieren	Absorb Elements	1	Druide" />Druide Magier" />Magier Waldläufer" />Waldläufer Zauberer" />Zauberer Artificer" />Artificer	Bannzauber	nein	1 Reaktion	G	nein	XGE, PotA, EEPC	153	150
+Erdrütteln	Earth Tremor	1	Barde" />Barde Druide" />Druide Magier" />Magier Zauberer" />Zauberer	Hervorrufung	nein	1 Aktion	VG	nein	XGE, PotA, EEPC	154	155
+Erzwungenes Duell	Compelled Duel	1	Paladin" />Paladin	Verzauberung	nein	1 Bonus-Aktion	V	Konz.	PHB	228	224
+Falsches Leben	False Life	1	Magier" />Magier Zauberer" />Zauberer Artificer" />Artificer	Nekromantie	nein	1 Aktion	VGM	nein	PHB, SRD, FF2G	228	239
+Fangschlinge	Snare	1	Druide" />Druide Magier" />Magier Waldläufer" />Waldläufer Artificer" />Artificer	Bannzauber	nein	1 Minute	GMgp	nein	XGE	154	165
+Federfall	Feather Fall	1	Barde" />Barde Magier" />Magier Zauberer" />Zauberer Artificer" />Artificer	Verwandlung	nein	1 Reaktion	VM	nein	PHB, SRD, FF2G	228	239
+Feenfeuer	Faerie Fire	1	Barde" />Barde Druide" />Druide Artificer" />Artificer	Hervorrufung	nein	1 Aktion	V	Konz.	PHB, SRD, FF2G	228	239
+Fesselnder Schlag	Ensnaring Strike	1	Waldläufer" />Waldläufer	Beschwörung	nein	1 Bonus-Aktion	V	Konz.	PHB	229	237
+Gift und Krankheit entdecken	Detect Poison and Disease	1	Druide" />Druide Kleriker" />Kleriker Paladin" />Paladin Waldläufer" />Waldläufer	Erkenntniszauber	Ritual	1 Aktion	VGM	Konz.	PHB, SRD, FF2G	236	231
+Gute Beeren	Goodberry	1	Druide" />Druide Waldläufer" />Waldläufer	Verwandlung	nein	1 Aktion	VGM	nein	PHB, SRD, FF2G	238	246
+Gutes und Böses entdecken	Detect Evil and Good	1	Kleriker" />Kleriker Paladin" />Paladin	Erkenntniszauber	nein	1 Aktion	VG	Konz.	PHB, SRD, FF2G	238	231
+Göttliche Gunst	Divine Favor	1	Paladin" />Paladin	Hervorrufung	nein	1 Bonus-Aktion	VG	Konz.	PHB, SRD, FF2G	238	234
+Heilendes Wort	Healing Word	1	Barde" />Barde Druide" />Druide Kleriker" />Kleriker	Hervorrufung	nein	1 Bonus-Aktion	V	nein	PHB, SRD, FF2G, DoSI	239	250
+Heiligtum	Sanctuary	1	Kleriker" />Kleriker Artificer" />Artificer	Bannzauber	nein	1 Bonus-Aktion	VGM	nein	PHB, SRD, FF2G, DoSI	239	272
+Heldenmut	Heroism	1	Barde" />Barde Paladin" />Paladin	Verzauberung	nein	1 Aktion	VG	Konz.	PHB, SRD, FF2G	240	250
+Hexenpfeil	Witch Bolt	1	Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer	Hervorrufung	nein	1 Aktion	VGM	Konz.	PHB	240	289
+Höllischer Tadel	Hellish Rebuke	1	Hexenmeister" />Hexenmeister	Hervorrufung	nein	1 Reaktion	VG	nein	PHB, SRD	240	250
+Identifizieren	Identify	1	Barde" />Barde Magier" />Magier Artificer" />Artificer	Erkenntniszauber	Ritual	1 Minute	VGMgp	nein	PHB, SRD, FF2G	241	252
+Illusionsschrift	Illusory Script	1	Barde" />Barde Hexenmeister" />Hexenmeister Magier" />Magier	Illusion	Ritual	1 Minute	GMgp	nein	PHB, SRD, FF2G	241	252
+Katapult	Catapult	1	Magier" />Magier Zauberer" />Zauberer Artificer" />Artificer	Verwandlung	nein	1 Aktion	G	nein	XGE, PotA, EEPC	159	150
+Lange Schritte	Longstrider	1	Barde" />Barde Druide" />Druide Magier" />Magier Waldläufer" />Waldläufer Artificer" />Artificer	Verwandlung	nein	1 Aktion	VGM	nein	PHB, SRD, FF2G	245	256
+Lautloses Trugbild	Silent Image	1	Barde" />Barde Magier" />Magier Zauberer" />Zauberer	Illusion	nein	1 Aktion	VGM	Konz.	PHB, SRD, FF2G	245	276
+Lenkendes Geschoss	Guiding Bolt	1	Kleriker" />Kleriker	Hervorrufung	nein	1 Aktion	VG	nein	PHB, SRD, FF2G, DoSI	246	248
+Magie entdecken	Detect Magic	1	Barde" />Barde Druide" />Druide Kleriker" />Kleriker Magier" />Magier Paladin" />Paladin Waldläufer" />Waldläufer Zauberer" />Zauberer Artificer" />Artificer	Erkenntniszauber	Ritual	1 Aktion	VG	Konz.	PHB, SRD, FF2G, DoSI	246	231
+Magierrüstung	Mage Armor	1	Magier" />Magier Zauberer" />Zauberer	Bannzauber	nein	1 Aktion	VGM	nein	PHB, SRD, FF2G, DoSI	248	256
+Magisches Geschoss	Magic Missile	1	Magier" />Magier Zauberer" />Zauberer	Hervorrufung	nein	1 Aktion	VG	nein	PHB, SRD, FF2G, DoSI	248	257
+Mit Tieren sprechen	Speak with Animals	1	Barde" />Barde Druide" />Druide Waldläufer" />Waldläufer	Erkenntniszauber	Ritual	1 Aktion	VG	nein	PHB, SRD, FF2G	250	277
+Nahrung und Wasser reinigen	Purify Food and Drink	1	Druide" />Druide Kleriker" />Kleriker Paladin" />Paladin Artificer" />Artificer	Verwandlung	Ritual	1 Aktion	VG	nein	PHB, SRD, FF2G	253	270
+Nebelwolke	Fog Cloud	1	Druide" />Druide Magier" />Magier Waldläufer" />Waldläufer Zauberer" />Zauberer	Beschwörung	nein	1 Aktion	VG	Konz.	PHB, SRD, FF2G	253	243
+Person bezaubern	Charm Person	1	Barde" />Barde Druide" />Druide Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer	Verzauberung	nein	1 Aktion	VG	nein	PHB, SRD, FF2G	255	221
+Rascher Rückzug	Expeditious Retreat	1	Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer Artificer" />Artificer	Verwandlung	nein	1 Bonus-Aktion	VG	Konz.	PHB, SRD, FF2G	257	238
+Rüstung von Agathys	Armor of Agathys	1	Hexenmeister" />Hexenmeister	Bannzauber	nein	1 Aktion	VGM	nein	PHB	259	215
+Schild	Shield	1	Magier" />Magier Zauberer" />Zauberer	Bannzauber	nein	1 Reaktion	VG	nein	PHB, SRD, FF2G, DoSI	260	275
+Schild des Glaubens	Shield of Faith	1	Kleriker" />Kleriker Paladin" />Paladin	Bannzauber	nein	1 Bonus-Aktion	VGM	Konz.	PHB, SRD, FF2G, DoSI	260	275
+Schlaf	Sleep	1	Barde" />Barde Magier" />Magier Zauberer" />Zauberer	Verzauberung	nein	1 Aktion	VGM	nein	PHB, SRD, FF2G, DoSI	261	276
+Schmieren	Grease	1	Magier" />Magier Artificer" />Artificer	Beschwörung	nein	1 Aktion	VGM	nein	PHB, SRD, FF2G	261	246
+Schutz vor Gut und Böse	Protection from Evil and Good	1	Hexenmeister" />Hexenmeister Kleriker" />Kleriker Magier" />Magier Paladin" />Paladin	Bannzauber	nein	1 Aktion	VGM	Konz.	PHB, SRD, FF2G, DoSI	262	270
+Segnen	Bless	1	Kleriker" />Kleriker Paladin" />Paladin	Verzauberung	nein	1 Aktion	VGM	Konz.	PHB, SRD, FF2G, DoSI	264	219
+Selbstverkleidung	Disguise Self	1	Barde" />Barde Magier" />Magier Zauberer" />Zauberer Artificer" />Artificer	Illusion	nein	1 Aktion	VG	nein	PHB, SRD, FF2G	264	233
+Sengendes Niederstrecken	Searing Smite	1	Paladin" />Paladin	Hervorrufung	nein	1 Bonus-Aktion	V	Konz.	PHB	264	274
+Sprachen verstehen	Comprehend Languages	1	Barde" />Barde Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer	Erkenntniszauber	Ritual	1 Aktion	VGM	nein	PHB, SRD, FF2G, DoSI	268	224
+Springen	Jump	1	Druide" />Druide Magier" />Magier Waldläufer" />Waldläufer Zauberer" />Zauberer Artificer" />Artificer	Verwandlung	nein	1 Aktion	VGM	nein	PHB, SRD, FF2G	268	254
+Sprühende Farben	Color Spray	1	Magier" />Magier Zauberer" />Zauberer	Illusion	nein	1 Aktion	VGM	nein	PHB, SRD, FF2G	268	222
+Strahl der Übelkeit	Ray of Sickness	1	Magier" />Magier Zauberer" />Zauberer	Nekromantie	nein	1 Aktion	VG	nein	PHB, DoSI	269	271
+Tashas fürchterlicher Lachanfall	Tasha's Hideous Laughter	1	Barde" />Barde Magier" />Magier	Verzauberung	nein	1 Aktion	VGM	Konz.	PHB, SRD	271	280
+Tashas ätzendes Gebräu	Tasha's Caustic Brew	1	Magier" />Magier Zauberer" />Zauberer Artificer" />Artificer	Hervorrufung	nein	1 Aktion	VGM	Konz.	TCoE	110	115
+Tensers Schwebende Scheibe	Tenser's Floating Disk	1	Magier" />Magier	Beschwörung	Ritual	1 Aktion	VGM	nein	PHB, SRD	272	282
+Tierbindung	Beast Bond	1	Druide" />Druide Waldläufer" />Waldläufer	Erkenntniszauber	nein	1 Aktion	VGM	Konz.	XGE, PotA, EEPC	167	150
+Tierfreundschaft	Animal Friendship	1	Barde" />Barde Druide" />Druide Waldläufer" />Waldläufer	Verzauberung	nein	1 Aktion	VGM	nein	PHB, SRD, FF2G	274	212
+Unsichtbarer Diener	Unseen Servant	1	Barde" />Barde Hexenmeister" />Hexenmeister Magier" />Magier	Beschwörung	Ritual	1 Aktion	VGM	nein	PHB, SRD, FF2G	277	284
+Verderben	Bane	1	Barde" />Barde Kleriker" />Kleriker	Verzauberung	nein	1 Aktion	VGM	Konz.	PHB, SRD, FF2G	279	216
+Verstricken	Entangle	1	Druide" />Druide	Beschwörung	nein	1 Aktion	VG	Konz.	PHB, SRD, FF2G	281	238
+Vertrauten finden	Find Familiar	1	Magier" />Magier	Beschwörung	Ritual	1 Stunde	VGMgp	nein	PHB, SRD, FF2G	280	240
+Verwünschen	Hex	1	Hexenmeister" />Hexenmeister	Verzauberung	nein	1 Bonus-Aktion	VGM	Konz.	PHB	281	251
+Wasser erschaffen oder zerstören	Create or Destroy Water	1	Druide" />Druide Kleriker" />Kleriker	Verwandlung	nein	1 Aktion	VGM	nein	PHB, SRD, FF2G	284	229
+Wunden heilen	Cure Wounds	1	Barde" />Barde Druide" />Druide Kleriker" />Kleriker Paladin" />Paladin Waldläufer" />Waldläufer Artificer" />Artificer	Hervorrufung	nein	1 Aktion	VG	nein	PHB, SRD, FF2G, DoSI	287	230
+Wunden verursachen	Inflict Wounds	1	Kleriker" />Kleriker	Nekromantie	nein	1 Aktion	VG	nein	PHB, SRD, FF2G	287	253
+Zeichen des Jägers	Hunter's Mark	1	Waldläufer" />Waldläufer	Erkenntniszauber	nein	1 Bonus-Aktion	V	Konz.	PHB, SRD, FF2G	288	251
+Zephyrschlag	Zephyr Strike	1	Waldläufer" />Waldläufer	Verwandlung	nein	1 Bonus-Aktion	V	Konz.	XGE	171	171
+Zeremonie	Ceremony	1	Kleriker" />Kleriker Paladin" />Paladin	Bannzauber	Ritual	1 Stunde	VGMgp	nein	XGE	171	151
+Zorniges Niederstrecken	Wrathful Smite	1	Paladin" />Paladin	Hervorrufung	nein	1 Bonus-Aktion	V	Konz.	PHB	289	289
+Aganazzars Versenger	Aganazzar's Scorcher	2	Magier" />Magier Zauberer" />Zauberer	Hervorrufung	nein	1 Aktion	VGM	nein	XGE, PotA, EEPC	150	150
+Arkanes Schloss	Arcane Lock	2	Magier" />Magier Artificer" />Artificer	Bannzauber	nein	1 Aktion	VGMgp	nein	PHB, SRD, FF2G	213	215
+Attribut verbessern	Enhance Ability	2	Barde" />Barde Druide" />Druide Kleriker" />Kleriker Zauberer" />Zauberer Artificer" />Artificer	Verwandlung	nein	1 Aktion	VGM	Konz.	PHB, SRD, FF2G	214	237
+Beistand	Aid	2	Kleriker" />Kleriker Paladin" />Paladin Artificer" />Artificer	Bannzauber	nein	1 Aktion	VGM	nein	PHB, SRD, FF2G	217	211
+Blindheit/Taubheit	Blindness/Deafness	2	Barde" />Barde Kleriker" />Kleriker Magier" />Magier Zauberer" />Zauberer	Nekromantie	nein	1 Aktion	V	nein	PHB, SRD, FF2G	218	219
+Brandmarkendes Niederstrecken	Branding Smite	2	Paladin" />Paladin	Hervorrufung	nein	1 Bonus-Aktion	V	Konz.	PHB, FF2G	219	219
+Dauerhafte Flamme	Continual Flame	2	Kleriker" />Kleriker Magier" />Magier Artificer" />Artificer	Hervorrufung	nein	1 Aktion	VGMgp	nein	PHB, SRD, FF2G	221	227
+Dolchwolke	Cloud of Daggers	2	Barde" />Barde Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer	Beschwörung	nein	1 Aktion	VGM	Konz.	PHB	221	222
+Dornenwuchs	Spike Growth	2	Druide" />Druide Waldläufer" />Waldläufer	Verwandlung	nein	1 Aktion	VGM	Konz.	PHB, SRD, FF2G	222	277
+Drachenodem	Dragon's Breath	2	Magier" />Magier Zauberer" />Zauberer	Verwandlung	nein	1 Bonus-Aktion	VGM	Konz.	XGE	152	154
+Dunkelheit	Darkness	2	Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer	Hervorrufung	nein	1 Aktion	VM	Konz.	PHB, SRD, FF2G	223	230
+Dunkelsicht	Darkvision	2	Druide" />Druide Magier" />Magier Waldläufer" />Waldläufer Zauberer" />Zauberer Artificer" />Artificer	Verwandlung	nein	1 Aktion	VGM	nein	PHB, SRD, FF2G	223	230
+Einflüsterung	Suggestion	2	Barde" />Barde Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer	Verzauberung	nein	1 Aktion	VM	Konz.	PHB, SRD, FF2G	224	279
+Erdbindung	Earthbind	2	Druide" />Druide Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer	Verwandlung	nein	1 Aktion	V	Konz.	XGE, PotA, EEPC	154	154
+Fallen finden	Find Traps	2	Druide" />Druide Kleriker" />Kleriker Waldläufer" />Waldläufer	Erkenntniszauber	nein	1 Aktion	VG	nein	PHB, SRD, FF2G	228	241
+Fesseln	Enthrall	2	Barde" />Barde Hexenmeister" />Hexenmeister	Verzauberung	nein	1 Aktion	VG	nein	PHB, SRD, FF2G	229	238
+Feuerwerk	Pyrotechnics	2	Barde" />Barde Magier" />Magier Zauberer" />Zauberer Artificer" />Artificer	Verwandlung	nein	1 Aktion	VG	nein	XGE, PotA, EEPC	155	163
+Flammenklinge	Flame Blade	2	Druide" />Druide	Hervorrufung	nein	1 Bonus-Aktion	VGM	Konz.	PHB, SRD, FF2G	231	242
+Flammenkugel	Flaming Sphere	2	Druide" />Druide Magier" />Magier	Beschwörung	nein	1 Aktion	VGM	Konz.	PHB, SRD, FF2G, DoSI	231	242
+Gebet der Heilung	Prayer of Healing	2	Kleriker" />Kleriker	Hervorrufung	nein	10 Minuten	V	nein	PHB, SRD, FF2G	233	267
+Gedanken wahrnehmen	Detect Thoughts	2	Barde" />Barde Magier" />Magier Zauberer" />Zauberer	Erkenntniszauber	nein	1 Aktion	VGM	Konz.	PHB, SRD, FF2G	233	231
+Gedankendorn	Mind Spike	2	Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer	Erkenntniszauber	nein	1 Aktion	G	Konz.	XGE	156	162
+Gefühle besänftigen	Calm Emotions	2	Barde" />Barde Kleriker" />Kleriker	Verzauberung	nein	1 Aktion	VG	Konz.	PHB, SRD, FF2G	234	221
+Gegenstand aufspüren	Locate Object	2	Barde" />Barde Druide" />Druide Kleriker" />Kleriker Magier" />Magier Paladin" />Paladin Waldläufer" />Waldläufer	Erkenntniszauber	nein	1 Aktion	VGM	Konz.	PHB, SRD, FF2G	234	256
+Gestalt verändern	Alter Self	2	Magier" />Magier Zauberer" />Zauberer Artificer" />Artificer	Verwandlung	nein	1 Aktion	VG	Konz.	PHB, SRD, FF2G	235	211
+Heilungsgeist	Healing Spirit	2	Druide" />Druide Waldläufer" />Waldläufer	Beschwörung	nein	1 Bonus-Aktion	VG	Konz.	XGE	156	157
+Himmelschreiben	Skywrite	2	Barde" />Barde Druide" />Druide Magier" />Magier Artificer" />Artificer	Verwandlung	Ritual	1 Aktion	VG	Konz.	XGE, PotA, EEPC	156	165
+Klopfen	Knock	2	Barde" />Barde Magier" />Magier Zauberer" />Zauberer	Verwandlung	nein	1 Aktion	V	nein	PHB, SRD, FF2G	243	254
+Krone des Wahnsinns	Crown of Madness	2	Barde" />Barde Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer	Verzauberung	nein	1 Aktion	VG	Konz.	PHB	244	229
+Macht der Vorstellungskraft	Phantasmal Force	2	Barde" />Barde Magier" />Magier Zauberer" />Zauberer	Illusion	nein	1 Aktion	VGM	Konz.	PHB	246	264
+Magische Waffe	Magic Weapon	2	Magier" />Magier Paladin" />Paladin Artificer" />Artificer	Verwandlung	nein	1 Bonus-Aktion	VG	Konz.	PHB, SRD, FF2G	248	257
+Magischer Mund	Magic Mouth	2	Barde" />Barde Magier" />Magier Artificer" />Artificer	Illusion	Ritual	1 Minute	VGMgp	nein	PHB, SRD, FF2G	248	257
+Maximilians Erdgriff	Maximilian's Earthen Grasp	2	Magier" />Magier Zauberer" />Zauberer	Verwandlung	nein	1 Aktion	VGM	Konz.	XGE, PotA, EEPC	162	161
+Melfs Säurepfeil	Melf's Acid Arrow	2	Magier" />Magier	Hervorrufung	nein	1 Aktion	VGM	nein	PHB	249	259
+Metall erhitzen	Heat Metal	2	Barde" />Barde Druide" />Druide Artificer" />Artificer	Verwandlung	nein	1 Aktion	VGM	Konz.	PHB, SRD, FF2G	249	250
+Mondstrahl	Moonbeam	2	Druide" />Druide	Hervorrufung	nein	1 Aktion	VGM	Konz.	PHB, SRD, FF2G	251	261
+Nathairs Niedertracht	Nathair's Mischief	2		Illusion	nein	1 Aktion	GM	Konz.	FToD	21	20
+Nebelschritt	Misty Step	2	Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer	Beschwörung	nein	1 Bonus-Aktion	V	nein	PHB, SRD, FF2G, DoSI	253	260
+Nystuls magische Aura	Nystul's Magic Aura	2	Magier" />Magier	Illusion	nein	1 Aktion	VGM	nein	PHB, SRD	253	263
+Person festhalten	Hold Person	2	Barde" />Barde Druide" />Druide Hexenmeister" />Hexenmeister Kleriker" />Kleriker Magier" />Magier Zauberer" />Zauberer	Verzauberung	nein	1 Aktion	VGM	Konz.	PHB, SRD, FF2G, DoSI	255	251
+Pfeilspalier	Cordon of Arrows	2	Waldläufer" />Waldläufer	Verwandlung	nein	1 Aktion	VGM	nein	PHB	255	228
+Reittier finden	Find Steed	2	Paladin" />Paladin	Beschwörung	nein	10 Minuten	VG	nein	PHB, SRD, FF2G	258	240
+Rimes Bindendes Eis	Rime's Binding Ice	2		Hervorrufung	nein	1 Aktion	GM	nein	FToD	22	21
+Rindenhaut	Barkskin	2	Druide" />Druide Waldläufer" />Waldläufer	Verwandlung	nein	1 Aktion	VGM	Konz.	PHB, SRD, FF2G	259	217
+Sanfte Ruhe	Gentle Repose	2	Kleriker" />Kleriker Magier" />Magier	Nekromantie	Ritual	1 Aktion	VGM	nein	PHB, SRD, FF2G	260	245
+Schattenklinge	Shadow Blade	2	Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer	Illusion	nein	1 Bonus-Aktion	VG	Konz.	XGE	164	164
+Schutz vor Gift	Protection from Poison	2	Druide" />Druide Kleriker" />Kleriker Paladin" />Paladin Waldläufer" />Waldläufer Artificer" />Artificer	Bannzauber	nein	1 Aktion	VG	nein	PHB, SRD, FF2G	262	270
+Schutzwind	Warding Wind	2	Barde" />Barde Druide" />Druide Magier" />Magier Zauberer" />Zauberer	Hervorrufung	nein	1 Aktion	V	Konz.	XGE, PotA, EEPC	164	170
+Schwache Genesung	Lesser Restoration	2	Barde" />Barde Druide" />Druide Kleriker" />Kleriker Paladin" />Paladin Waldläufer" />Waldläufer Artificer" />Artificer	Bannzauber	nein	1 Aktion	VG	nein	PHB, SRD, FF2G, DoSI	263	255
+Schweben	Levitate	2	Magier" />Magier Zauberer" />Zauberer Artificer" />Artificer	Verwandlung	nein	1 Aktion	VGM	Konz.	PHB, SRD, FF2G	263	255
+Schwächestrahl	Ray of Enfeeblement	2	Hexenmeister" />Hexenmeister Magier" />Magier	Nekromantie	nein	1 Aktion	VG	Konz.	PHB, SRD, FF2G	263	271
+Schützendes Band	Warding Bond	2	Kleriker" />Kleriker	Bannzauber	nein	1 Aktion	VGMgp	nein	PHB, SRD, FF2G	262	287
+Seiltrick	Rope Trick	2	Magier" />Magier Artificer" />Artificer	Verwandlung	nein	1 Aktion	VGM	nein	PHB, SRD, FF2G	264	272
+Sengender Strahl	Scorching Ray	2	Magier" />Magier Zauberer" />Zauberer	Hervorrufung	nein	1 Aktion	VG	nein	PHB, SRD, FF2G	264	273
+Snillocs Schneeballschwarm	Snilloc's Snowball Swarm	2	Magier" />Magier Zauberer" />Zauberer	Hervorrufung	nein	1 Aktion	VGM	nein	XGE, PotA, EEPC	165	165
+Spiegelbilder	Mirror Image	2	Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer	Illusion	nein	1 Aktion	VG	nein	PHB, SRD, FF2G	266	260
+Spinnenklettern	Spider Climb	2	Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer Artificer" />Artificer	Verwandlung	nein	1 Aktion	VGM	Konz.	PHB, SRD, FF2G	266	277
+Spinnennetz	Web	2	Magier" />Magier Zauberer" />Zauberer Artificer" />Artificer	Beschwörung	nein	1 Aktion	VGM	Konz.	PHB, SRD, FF2G	266	287
+Spurloses gehen	Pass without Trace	2	Druide" />Druide Waldläufer" />Waldläufer	Bannzauber	nein	1 Aktion	VGM	Konz.	PHB, SRD, FF2G	268	264
+Staubteufel	Dust Devil	2	Druide" />Druide Magier" />Magier Zauberer" />Zauberer	Beschwörung	nein	1 Aktion	VGM	Konz.	XGE, PotA, EEPC	165	154
+Stille	Silence	2	Barde" />Barde Kleriker" />Kleriker Waldläufer" />Waldläufer	Illusion	Ritual	1 Aktion	VG	Konz.	PHB, SRD, FF2G	269	275
+Tashas Gedankenpeitsche	Tasha's Mind Whip	2	Magier" />Magier Zauberer" />Zauberer	Verzauberung	nein	1 Aktion	V	nein	TCoE	111	115
+Tier beschwören	Summon Beast	2	Druide" />Druide Waldläufer" />Waldläufer	Beschwörung	nein	1 Aktion	VGMgp	Konz.	TCoE	111	109
+Tier oder Pflanze aufspüren	Locate Animals or Plants	2	Barde" />Barde Druide" />Druide Waldläufer" />Waldläufer	Erkenntniszauber	Ritual	1 Aktion	VGM	nein	PHB, SRD, FF2G	273	256
+Tierbote	Animal Messenger	2	Barde" />Barde Druide" />Druide Waldläufer" />Waldläufer	Verzauberung	Ritual	1 Aktion	VGM	nein	PHB, SRD, FF2G	273	212
+Tiersinn	Beast Sense	2	Druide" />Druide Waldläufer" />Waldläufer	Erkenntniszauber	Ritual	1 Aktion	G	Konz.	PHB	274	217
+Unsichtbares Sehen	See Invisibility	2	Barde" />Barde Magier" />Magier Zauberer" />Zauberer Artificer" />Artificer	Erkenntniszauber	nein	1 Aktion	VGM	nein	PHB, SRD, FF2G	277	274
+Unsichtbarkeit	Invisibility	2	Barde" />Barde Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer Artificer" />Artificer	Illusion	nein	1 Aktion	VGM	Konz.	PHB, SRD, FF2G, DoSI	277	254
+Vergrössern/Verkleinern	Enlarge/Reduce	2	Magier" />Magier Zauberer" />Zauberer Artificer" />Artificer	Verwandlung	nein	1 Aktion	VGM	Konz.	PHB, SRD, FF2G	279	237
+Verschwimmen	Blur	2	Magier" />Magier Zauberer" />Zauberer Artificer" />Artificer	Illusion	nein	1 Aktion	V	Konz.	PHB, SRD, FF2G	280	219
+Vorahnung	Augury	2	Kleriker" />Kleriker	Erkenntniszauber	Ritual	1 Minute	VGMgp	nein	PHB, SRD, FF2G	281	215
+Waffe des Glaubens	Spiritual Weapon	2	Kleriker" />Kleriker	Hervorrufung	nein	1 Bonus-Aktion	VG	nein	PHB, SRD, FF2G, DoSI	282	278
+Windstoss	Gust of Wind	2	Druide" />Druide Magier" />Magier Zauberer" />Zauberer	Hervorrufung	nein	1 Aktion	VGM	Konz.	PHB, SRD, FF2G	286	248
+Zerbersten	Shatter	2	Barde" />Barde Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer	Hervorrufung	nein	1 Aktion	VGM	nein	PHB, SRD, FF2G, DoSI	288	275
+Zone der Wahrheit	Zone of Truth	2	Barde" />Barde Kleriker" />Kleriker Paladin" />Paladin	Verzauberung	nein	1 Aktion	VG	nein	PHB, SRD, FF2G	289	289
+Ashardalons Schritt	Ashardalon's Stride	3		Verwandlung	nein	1 Bonus-Aktion	VG	Konz.	FToD	19	19
+Auf Wasser gehen	Water Walk	3	Druide" />Druide Kleriker" />Kleriker Waldläufer" />Waldläufer Zauberer" />Zauberer Artificer" />Artificer	Verwandlung	Ritual	1 Aktion	VGM	nein	PHB, SRD, FF2G	215	287
+Aura der Gesundheit	Aura of Vitality	3	Kleriker" />Kleriker Paladin" />Paladin	Hervorrufung	nein	1 Aktion	V	Konz.	PHB	215	216
+Ausbrechende Erde	Erupting Earth	3	Druide" />Druide Magier" />Magier Zauberer" />Zauberer	Verwandlung	nein	1 Aktion	VGM	nein	XGE, PotA, EEPC	150	155
+Beschwörung schwacher Dämonen	Summon Lesser Demons	3	Hexenmeister" />Hexenmeister Magier" />Magier	Beschwörung	nein	1 Aktion	VGM	Konz.	XGE	151	167
+Blendendes Niederstrecken	Blinding Smite	3	Paladin" />Paladin	Hervorrufung	nein	1 Bonus-Aktion	V	Konz.	PHB	218	219
+Blitz	Lightning Bolt	3	Magier" />Magier Zauberer" />Zauberer	Hervorrufung	nein	1 Aktion	VGM	nein	PHB, SRD, FF2G	218	255
+Blitze herbeirufen	Call Lightning	3	Druide" />Druide	Beschwörung	nein	1 Aktion	VG	Konz.	PHB, SRD, FF2G	218	220
+Blitzpfeil	Lightning Arrow	3	Waldläufer" />Waldläufer	Verwandlung	nein	1 Bonus-Aktion	VG	Konz.	PHB	218	255
+Donnerschritt	Thunder Step	3	Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer	Beschwörung	nein	1 Aktion	V	nein	XGE	152	168
+Elementare Waffe	Elemental Weapon	3	Paladin" />Paladin Artificer" />Artificer	Verwandlung	nein	1 Aktion	VG	Konz.	PHB	225	237
+Feenwesen beschwören	Summon Fey	3	Druide" />Druide Hexenmeister" />Hexenmeister Magier" />Magier Waldläufer" />Waldläufer	Beschwörung	nein	1 Aktion	VGMgp	Konz.	TCoE	106	112
+Feindüberschuss	Enemies Abound	3	Barde" />Barde Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer	Verzauberung	nein	1 Aktion	VG	Konz.	XGE	155	155
+Feuerball	Fireball	3	Magier" />Magier Zauberer" />Zauberer	Hervorrufung	nein	1 Aktion	VGM	nein	PHB, SRD, FF2G	229	241
+Flammenpfeile	Flame Arrows	3	Druide" />Druide Magier" />Magier Waldläufer" />Waldläufer Zauberer" />Zauberer Artificer" />Artificer	Verwandlung	nein	1 Aktion	VG	Konz.	XGE, PotA, EEPC	155	156
+Fliegen	Fly	3	Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer Artificer" />Artificer	Verwandlung	nein	1 Aktion	VGM	Konz.	PHB, SRD, FF2G	232	243
+Flimmern	Blink	3	Magier" />Magier Zauberer" />Zauberer Artificer" />Artificer	Verwandlung	nein	1 Aktion	VG	nein	PHB, SRD, FF2G	232	219
+Fluch	Bestow Curse	3	Barde" />Barde Kleriker" />Kleriker Magier" />Magier	Nekromantie	nein	1 Aktion	VG	Konz.	PHB, SRD, FF2G	232	218
+Fluch brechen	Remove Curse	3	Hexenmeister" />Hexenmeister Kleriker" />Kleriker Magier" />Magier Paladin" />Paladin	Bannzauber	nein	1 Aktion	VG	nein	PHB, SRD, FF2G	232	271
+Flutwelle	Tidal Wave	3	Druide" />Druide Magier" />Magier Zauberer" />Zauberer	Beschwörung	nein	1 Aktion	VGM	nein	XGE, PotA, EEPC	156	168
+Furcht	Fear	3	Barde" />Barde Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer	Illusion	nein	1 Aktion	VGM	Konz.	PHB, SRD, FF2G	232	239
+Gasförmige Gestalt	Gaseous Form	3	Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer	Verwandlung	nein	1 Aktion	VGM	Konz.	PHB, SRD, FF2G	233	244
+Gegenzauber	Counterspell	3	Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer	Bannzauber	nein	1 Reaktion	G	nein	PHB, SRD, FF2G	235	228
+Geisterross	Phantom Steed	3	Magier" />Magier	Illusion	Ritual	1 Minute	VG	nein	PHB, SRD, FF2G	235	265
+Geistwolke	Spirit Shroud	3	Hexenmeister" />Hexenmeister Kleriker" />Kleriker Magier" />Magier Paladin" />Paladin	Nekromantie	nein	1 Bonus-Aktion	VG	Konz.	TCoE	107	108
+Glyphe des Schutzes	Glyph of Warding	3	Barde" />Barde Kleriker" />Kleriker Magier" />Magier Artificer" />Artificer	Bannzauber	nein	1 Stunde	VGMgp	nein	PHB, SRD, FF2G	236	245
+Hast	Haste	3	Magier" />Magier Zauberer" />Zauberer Artificer" />Artificer	Verwandlung	nein	1 Aktion	VGM	Konz.	PHB, SRD, FF2G	239	250
+Hellsehen	Clairvoyance	3	Barde" />Barde Kleriker" />Kleriker Magier" />Magier Zauberer" />Zauberer	Erkenntniszauber	nein	10 Minuten	VGMgp	Konz.	PHB, SRD, FF2G	240	222
+Hunger von Hadar	Hunger of Hadar	3	Hexenmeister" />Hexenmeister	Beschwörung	nein	1 Aktion	VGM	Konz.	PHB	241	251
+Hypnotisches Muster	Hypnotic Pattern	3	Barde" />Barde Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer	Illusion	nein	1 Aktion	GM	Konz.	PHB, SRD, FF2G	241	252
+Intellektfestung	Intellect Fortress	3	Barde" />Barde Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer Artificer" />Artificer	Bannzauber	nein	1 Aktion	V	Konz.	TCoE	108	107
+Kreuzfahrermantel	Crusader's Mantle	3	Paladin" />Paladin	Hervorrufung	nein	1 Aktion	V	Konz.	PHB	244	230
+Lebenstransfer	Life Transference	3	Kleriker" />Kleriker Magier" />Magier	Nekromantie	nein	1 Aktion	VG	nein	XGE	160	160
+Leomunds winzige Hütte	Leomund's Tiny Hut	3	Barde" />Barde Magier" />Magier	Hervorrufung	Ritual	1 Minute	VGM	nein	PHB, SRD	246	255
+Leuchtfeuer der Hoffnung	Beacon of Hope	3	Kleriker" />Kleriker	Bannzauber	nein	1 Aktion	VG	Konz.	PHB, SRD, FF2G	246	217
+Magie bannen	Dispel Magic	3	Barde" />Barde Druide" />Druide Hexenmeister" />Hexenmeister Kleriker" />Kleriker Magier" />Magier Paladin" />Paladin Zauberer" />Zauberer Artificer" />Artificer	Bannzauber	nein	1 Aktion	VG	nein	PHB, SRD, FF2G	247	234
+Massen-Heilendes Wort	Mass Healing Word	3	Kleriker" />Kleriker	Hervorrufung	nein	1 Bonus-Aktion	V	nein	PHB, SRD, FF2G	249	258
+Melfs präzise Meteore	Melf's Minute Meteors	3	Magier" />Magier Zauberer" />Zauberer	Hervorrufung	nein	1 Aktion	VGM	Konz.	XGE, PotA, EEPC	162	161
+Mit Pflanzen sprechen	Speak with Plants	3	Barde" />Barde Druide" />Druide Waldläufer" />Waldläufer	Verwandlung	nein	1 Aktion	VG	nein	PHB, SRD, FF2G	250	277
+Mit Stein verschmelzen	Meld into Stone	3	Druide" />Druide Kleriker" />Kleriker	Verwandlung	Ritual	1 Aktion	VG	nein	PHB, SRD, FF2G	250	259
+Mit Toten sprechen	Speak with Dead	3	Barde" />Barde Kleriker" />Kleriker	Nekromantie	nein	1 Aktion	VGM	nein	PHB, SRD, FF2G	250	277
+Mächtiges Trugbild	Major Image	3	Barde" />Barde Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer	Illusion	nein	1 Aktion	VGM	Konz.	PHB, SRD, FF2G	247	258
+Nahrung und Wasser erschaffen	Create Food and Water	3	Kleriker" />Kleriker Paladin" />Paladin Artificer" />Artificer	Beschwörung	nein	1 Aktion	VG	nein	PHB, SRD, FF2G	253	229
+Nickerchen	Catnap	3	Barde" />Barde Magier" />Magier Zauberer" />Zauberer Artificer" />Artificer	Verzauberung	nein	1 Aktion	GM	nein	XGE	163	151
+Pflanzenwachstum	Plant Growth	3	Barde" />Barde Druide" />Druide Waldläufer" />Waldläufer	Verwandlung	nein	1 Aktion	VG	nein	PHB, SRD, FF2G	255	266
+Sandwand	Wall of Sand	3	Magier" />Magier	Hervorrufung	nein	1 Aktion	VGM	Konz.	XGE, PotA, EEPC	163	170
+Schattenbrut beschwören	Summon Shadowspawn	3	Hexenmeister" />Hexenmeister Magier" />Magier	Beschwörung	nein	1 Aktion	VGMgp	Konz.	TCoE	109	113
+Schneesturm	Sleet Storm	3	Druide" />Druide Magier" />Magier Zauberer" />Zauberer	Beschwörung	nein	1 Aktion	VGM	Konz.	PHB, SRD	261	276
+Schusshagel beschwören	Conjure Barrage	3	Waldläufer" />Waldläufer	Beschwörung	nein	1 Aktion	VGM	nein	PHB	261	225
+Schutz vor Energie	Protection from Energy	3	Druide" />Druide Kleriker" />Kleriker Magier" />Magier Waldläufer" />Waldläufer Zauberer" />Zauberer Artificer" />Artificer	Bannzauber	nein	1 Aktion	VG	Konz.	PHB, SRD, FF2G	262	270
+Schutzgeister	Spirit Guardians	3	Kleriker" />Kleriker	Beschwörung	nein	1 Aktion	VGM	Konz.	PHB, SRD, FF2G	262	278
+Schutzkreis	Magic Circle	3	Hexenmeister" />Hexenmeister Kleriker" />Kleriker Magier" />Magier Paladin" />Paladin	Bannzauber	nein	1 Minute	VGMgp	nein	PHB, SRD, FF2G	262	256
+Stinkende Wolke	Stinking Cloud	3	Barde" />Barde Magier" />Magier Zauberer" />Zauberer	Beschwörung	nein	1 Aktion	VGM	Konz.	PHB, SRD, FF2G	269	278
+Tageslicht	Daylight	3	Druide" />Druide Kleriker" />Kleriker Paladin" />Paladin Waldläufer" />Waldläufer Zauberer" />Zauberer	Hervorrufung	nein	1 Aktion	VG	nein	PHB, SRD, FF2G	270	230
+Tiere beschwören	Conjure Animals	3	Druide" />Druide Waldläufer" />Waldläufer	Beschwörung	nein	1 Aktion	VG	Konz.	PHB, SRD, FF2G	273	225
+Tote beleben	Animate Dead	3	Kleriker" />Kleriker Magier" />Magier	Nekromantie	nein	1 Minute	VGM	nein	PHB, SRD, FF2G	275	212
+Totstellen	Feign Death	3	Barde" />Barde Druide" />Druide Kleriker" />Kleriker Magier" />Magier	Nekromantie	Ritual	1 Aktion	VGM	nein	PHB	276	240
+Unauffindbarkeit	Nondetection	3	Barde" />Barde Magier" />Magier Waldläufer" />Waldläufer	Bannzauber	nein	1 Aktion	VGMgp	nein	PHB, SRD, FF2G	277	263
+Untoten beschwören	Summon Undead	3	Hexenmeister" />Hexenmeister Magier" />Magier	Beschwörung	nein	1 Aktion	VGMgp	Konz.	TCoE	113	114
+Vampirgriff	Vampiric Touch	3	Hexenmeister" />Hexenmeister Magier" />Magier	Nekromantie	nein	1 Aktion	VG	Konz.	PHB, SRD, FF2G	278	285
+Verlangsamen	Slow	3	Magier" />Magier Zauberer" />Zauberer	Verwandlung	nein	1 Aktion	VGM	Konz.	PHB, SRD, FF2G	279	277
+Verständigung	Sending	3	Barde" />Barde Kleriker" />Kleriker Magier" />Magier	Hervorrufung	nein	1 Aktion	VGM	nein	PHB, SRD, FF2G	280	274
+Wasser atmen	Water Breathing	3	Druide" />Druide Magier" />Magier Waldläufer" />Waldläufer Zauberer" />Zauberer Artificer" />Artificer	Verwandlung	Ritual	1 Aktion	VGM	nein	PHB, SRD, FF2G	284	287
+Wasserwand	Wall of Water	3	Druide" />Druide Magier" />Magier Zauberer" />Zauberer	Hervorrufung	nein	1 Aktion	VGM	Konz.	XGE, PotA, EEPC	169	170
+Wiederbeleben	Revivify	3	Kleriker" />Kleriker Paladin" />Paladin Artificer" />Artificer	Nekromantie	nein	1 Aktion	VGMgp	nein	PHB, SRD, FF2G	286	272
+Windwall	Wind Wall	3	Druide" />Druide Waldläufer" />Waldläufer	Hervorrufung	nein	1 Aktion	VGM	Konz.	PHB, SRD, FF2G	286	288
+Winziger Diener	Tiny Servant	3	Magier" />Magier Artificer" />Artificer	Verwandlung	nein	1 Minute	VG	nein	XGE	170	168
+Zungen	Tongues	3	Barde" />Barde Hexenmeister" />Hexenmeister Kleriker" />Kleriker Magier" />Magier Zauberer" />Zauberer	Erkenntniszauber	nein	1 Aktion	VM	nein	PHB, SRD, FF2G	289	283
+Aberration beschwören	Summon Aberration	4	Hexenmeister" />Hexenmeister Magier" />Magier	Beschwörung	nein	1 Aktion	VGMgp	Konz.	TCoE	104	109
+Arkanes Auge	Arcane Eye	4	Magier" />Magier Artificer" />Artificer	Erkenntniszauber	nein	1 Aktion	VGM	Konz.	PHB, SRD, FF2G	213	214
+Aura der Reinheit	Aura of Purity	4	Kleriker" />Kleriker Paladin" />Paladin	Bannzauber	nein	1 Aktion	V	Konz.	PHB	215	216
+Aura des Lebens	Aura of Life	4	Kleriker" />Kleriker Paladin" />Paladin	Bannzauber	nein	1 Aktion	V	Konz.	PHB	215	216
+Beschwörung höherer Dämonen	Summon Greater Demon	4	Hexenmeister" />Hexenmeister Magier" />Magier	Beschwörung	nein	1 Aktion	VGM	Konz.	XGE	150	166
+Besseres Reittier finden	Find Greater Steed	4	Paladin" />Paladin	Beschwörung	nein	10 Minuten	VG	nein	XGE	151	156
+Bewegungsfreiheit	Freedom of Movement	4	Barde" />Barde Druide" />Druide Kleriker" />Kleriker Waldläufer" />Waldläufer Artificer" />Artificer	Bannzauber	nein	1 Aktion	VGM	nein	PHB, SRD, FF2G	217	244
+Dimensionstür	Dimension Door	4	Barde" />Barde Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer	Beschwörung	nein	1 Aktion	V	nein	PHB, SRD, FF2G	221	233
+Dürre	Blight	4	Druide" />Druide Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer	Nekromantie	nein	1 Aktion	VG	nein	PHB, SRD, FF2G	223	219
+Eissturm	Ice Storm	4	Druide" />Druide Magier" />Magier Zauberer" />Zauberer	Hervorrufung	nein	1 Aktion	VGM	nein	PHB, SRD, FF2G	225	252
+Elementar beschwören	Summon Elemental	4	Druide" />Druide Magier" />Magier Waldläufer" />Waldläufer	Beschwörung	nein	1 Aktion	VGMgp	Konz.	TCoE	106	111
+Elementarverderben	Elemental Bane	4	Druide" />Druide Hexenmeister" />Hexenmeister Magier" />Magier Artificer" />Artificer	Verwandlung	nein	1 Aktion	VG	Konz.	XGE, PotA, EEPC	153	155
+Evards Schwarze Tentakel	Evard's Black Tentacles	4	Magier" />Magier	Beschwörung	nein	1 Aktion	VGM	Konz.	PHB	228	238
+Feuerschild	Fire Shield	4	Magier" />Magier	Hervorrufung	nein	1 Aktion	VGM	nein	PHB, SRD, FF2G	229	242
+Feuerwand	Wall of Fire	4	Druide" />Druide Magier" />Magier Zauberer" />Zauberer	Hervorrufung	nein	1 Aktion	VGM	Konz.	PHB, SRD, FF2G	230	285
+Hüter der Natur	Guardian of Nature	4	Druide" />Druide Waldläufer" />Waldläufer	Verwandlung	nein	1 Bonus-Aktion	V	Konz.	XGE	157	157
+Hüter des Glaubens	Guardian of Faith	4	Kleriker" />Kleriker	Beschwörung	nein	1 Aktion	V	nein	PHB, SRD, FF2G	241	246
+Konstrukt beschwören	Summon Construct	4	Magier" />Magier Artificer" />Artificer	Beschwörung	nein	1 Aktion	VGMgp	Konz.	TCoE	109	111
+Krankmachende Strahlung	Sickening Radiance	4	Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer	Hervorrufung	nein	1 Aktion	VG	Konz.	XGE	160	164
+Kreatur aufspüren	Locate Creature	4	Barde" />Barde Druide" />Druide Kleriker" />Kleriker Magier" />Magier Paladin" />Paladin Waldläufer" />Waldläufer	Erkenntniszauber	nein	1 Aktion	VGM	Konz.	PHB, SRD, FF2G	244	256
+Leomunds geheime Truhe	Leomund's Secret Chest	4	Magier" />Magier Artificer" />Artificer	Beschwörung	nein	1 Aktion	VGMgp	nein	PHB, SRD	246	254
+Monster bezaubern	Charm Monster	4	Barde" />Barde Druide" />Druide Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer	Verzauberung	nein	1 Aktion	VG	nein	XGE	162	151
+Mordenkainens privates Heiligtum	Mordenkainen's Private Sanctum	4	Magier" />Magier Artificer" />Artificer	Bannzauber	nein	10 Minuten	VGM	nein	PHB, SRD	252	262
+Mordenkainens treuer Hund	Mordenkainen's Faithful Hound	4	Magier" />Magier Artificer" />Artificer	Beschwörung	nein	1 Aktion	VGM	nein	PHB, SRD	253	261
+Mächtige Unsichtbarkeit	Greater Invisibility	4	Barde" />Barde Magier" />Magier Zauberer" />Zauberer	Illusion	nein	1 Aktion	VG	Konz.	PHB, SRD, FF2G	247	246
+Otilukes Unverwüstliche Sphäre	Otiluke's Resilient Sphere	4	Magier" />Magier Artificer" />Artificer	Hervorrufung	nein	1 Aktion	VGM	Konz.	PHB, SRD	254	264
+Raulothims psychische Lanze	Raulothim's Psychic Lance	4		Verzauberung	nein	1 Aktion	V	nein	FToD	22	21
+Rieseninsekt	Giant Insect	4	Druide" />Druide	Verwandlung	nein	1 Aktion	VG	Konz.	PHB, SRD, FF2G	258	245
+Schatten der Moil	Shadow of Moil	4	Hexenmeister" />Hexenmeister	Nekromantie	nein	1 Aktion	VGMgp	Konz.	XGE	163	164
+Scheingelände	Hallucinatory Terrain	4	Barde" />Barde Druide" />Druide Hexenmeister" />Hexenmeister Magier" />Magier	Illusion	nein	10 Minuten	VGM	nein	PHB, SRD, FF2G	260	249
+Schlingranke	Grasping Vine	4	Druide" />Druide Waldläufer" />Waldläufer	Beschwörung	nein	1 Bonus-Aktion	VG	Konz.	PHB	261	246
+Schwache Elementare beschwören	Conjure Minor Elementals	4	Druide" />Druide Magier" />Magier	Beschwörung	nein	1 Minute	VG	Konz.	PHB, SRD, FF2G	263	226
+Stein formen	Stone Shape	4	Druide" />Druide Kleriker" />Kleriker Magier" />Magier Artificer" />Artificer	Verwandlung	nein	1 Aktion	VGM	nein	PHB, SRD, FF2G	268	278
+Steinhaut	Stoneskin	4	Druide" />Druide Magier" />Magier Waldläufer" />Waldläufer Zauberer" />Zauberer Artificer" />Artificer	Bannzauber	nein	1 Aktion	VGMgp	Konz.	PHB, SRD, FF2G	268	278
+Sturmkugel	Storm Sphere	4	Magier" />Magier Zauberer" />Zauberer	Hervorrufung	nein	1 Aktion	VG	Konz.	XGE, PotA, EEPC	166	166
+Tier beherrschen	Dominate Beast	4	Druide" />Druide Zauberer" />Zauberer	Verzauberung	nein	1 Aktion	VG	Konz.	PHB, SRD, FF2G	272	234
+Todesschutz	Death Ward	4	Kleriker" />Kleriker Paladin" />Paladin	Bannzauber	nein	1 Aktion	VG	nein	PHB, SRD	275	230
+Tödliches Phantom	Phantasmal Killer	4	Magier" />Magier	Illusion	nein	1 Aktion	VG	Konz.	PHB, SRD, FF2G	275	265
+Verarbeitung	Fabricate	4	Magier" />Magier Artificer" />Artificer	Verwandlung	nein	10 Minuten	VG	nein	PHB, SRD, FF2G	278	239
+Verbannung	Banishment	4	Hexenmeister" />Hexenmeister Kleriker" />Kleriker Magier" />Magier Paladin" />Paladin Zauberer" />Zauberer	Bannzauber	nein	1 Aktion	VGM	Konz.	PHB, SRD, FF2G	278	217
+Verwandlung	Polymorph	4	Barde" />Barde Druide" />Druide Magier" />Magier Zauberer" />Zauberer	Verwandlung	nein	1 Aktion	VGM	Konz.	PHB, SRD, FF2G	281	266
+Verwirrung	Confusion	4	Barde" />Barde Druide" />Druide Magier" />Magier Zauberer" />Zauberer	Verzauberung	nein	1 Aktion	VGM	Konz.	PHB, SRD, FF2G	281	224
+Wankendmachendes Niederstrecken	Staggering Smite	4	Paladin" />Paladin	Hervorrufung	nein	1 Bonus-Aktion	V	Konz.	PHB	284	278
+Wasser kontrollieren	Control Water	4	Druide" />Druide Kleriker" />Kleriker Magier" />Magier	Verwandlung	nein	1 Aktion	VGM	Konz.	PHB, SRD, FF2G	284	227
+Wasserkugel	Watery Sphere	4	Druide" />Druide Magier" />Magier Zauberer" />Zauberer	Beschwörung	nein	1 Aktion	VGM	Konz.	XGE, PotA, EEPC	169	170
+Weissagung	Divination	4	Kleriker" />Kleriker	Erkenntniszauber	Ritual	1 Aktion	VGMgp	nein	PHB, SRD, FF2G	285	234
+Wesen des Waldes beschwören	Conjure Woodland Beings	4	Druide" />Druide Waldläufer" />Waldläufer	Beschwörung	nein	1 Aktion	VGM	Konz.	PHB, SRD	285	226
+Zwang	Compulsion	4	Barde" />Barde	Verzauberung	nein	1 Aktion	VG	Konz.	PHB, SRD, FF2G	289	224
+Ätzkugel	Vitriolic Sphere	4	Magier" />Magier Zauberer" />Zauberer	Hervorrufung	nein	1 Aktion	VGM	nein	XGE, PotA, EEPC	150	170
+Ablenkung	Mislead	5	Barde" />Barde Magier" />Magier	Illusion	nein	1 Aktion	G	Konz.	PHB, SRD, FF2G	211	260
+Ansteckung	Contagion	5	Druide" />Druide Kleriker" />Kleriker	Nekromantie	nein	1 Aktion	VG	nein	PHB, SRD, FF2G	211	227
+Ausspähung	Scrying	5	Barde" />Barde Druide" />Druide Hexenmeister" />Hexenmeister Kleriker" />Kleriker Magier" />Magier	Erkenntniszauber	nein	10 Minuten	VGMgp	Konz.	PHB, SRD, FF2G	216	273
+Bigbys Hand	Bigby's Hand	5	Magier" />Magier Artificer" />Artificer	Hervorrufung	nein	1 Aktion	VGM	Konz.	PHB	217	218
+Bindung der Ebenen	Planar Binding	5	Barde" />Barde Druide" />Druide Kleriker" />Kleriker Magier" />Magier	Bannzauber	nein	1 Stunde	VGMgp	nein	PHB, SRD, FF2G	217	265
+Celestisches Wesen beschwören	Summon Celestial	5	Kleriker" />Kleriker Paladin" />Paladin	Beschwörung	nein	1 Aktion	VGMgp	Konz.	TCoE	105	110
+Drakonischen Geist beschwören	Summon Draconic Spirit	5		Beschwörung	nein	1 Aktion	VGM	Konz.	FToD	20	21
+Einswerden mit der Natur	Commune with Nature	5	Druide" />Druide Waldläufer" />Waldläufer	Erkenntniszauber	Ritual	1 Minute	VG	nein	PHB, SRD, FF2G	225	224
+Elementar beschwören	Conjure Elemental	5	Druide" />Druide Magier" />Magier	Beschwörung	nein	1 Minute	VGM	Konz.	PHB, SRD, FF2G	225	225
+Energiewand	Wall of Force	5	Magier" />Magier	Hervorrufung	nein	1 Aktion	VGM	Konz.	PHB, SRD, FF2G	226	285
+Entkräftung	Enervation	5	Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer	Nekromantie	nein	1 Aktion	VG	Konz.	XGE	154	155
+Erinnerung verändern	Modify Memory	5	Barde" />Barde Magier" />Magier	Verzauberung	nein	1 Aktion	VG	Konz.	PHB, SRD, FF2G	227	261
+Erschaffung	Creation	5	Magier" />Magier Zauberer" />Zauberer Artificer" />Artificer	Illusion	nein	1 Minute	VGM	nein	PHB, SRD, FF2G	227	229
+Erwecken	Awaken	5	Barde" />Barde Druide" />Druide	Verwandlung	nein	8 Stunden	VGMgp	nein	PHB, SRD	227	216
+Fernschritt	Far Step	5	Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer	Beschwörung	nein	1 Bonus-Aktion	V	Konz.	XGE	154	155
+Fertigkeitsermächtigung	Skill Empowerment	5	Barde" />Barde Magier" />Magier Zauberer" />Zauberer Artificer" />Artificer	Verwandlung	nein	1 Aktion	VG	Konz.	XGE	155	165
+Flammenschlag	Flame Strike	5	Kleriker" />Kleriker	Hervorrufung	nein	1 Aktion	VGM	nein	PHB, SRD, FF2G	231	242
+Geas	Geas	5	Barde" />Barde Druide" />Druide Kleriker" />Kleriker Magier" />Magier Paladin" />Paladin	Verzauberung	nein	1 Minute	V	nein	PHB, SRD, FF2G	233	244
+Gegenstände beleben	Animate Objects	5	Barde" />Barde Magier" />Magier Zauberer" />Zauberer Artificer" />Artificer	Verwandlung	nein	1 Aktion	VG	Konz.	PHB, SRD, FF2G	234	213
+Gutes und Böses bannen	Dispel Evil and Good	5	Kleriker" />Kleriker Paladin" />Paladin	Bannzauber	nein	1 Aktion	VGM	Konz.	PHB, SRD, FF2G	238	233
+Heilige Waffe	Holy Weapon	5	Kleriker" />Kleriker Paladin" />Paladin	Hervorrufung	nein	1 Bonus-Aktion	VG	Konz.	XGE	156	157
+Heiliges Gespräch	Commune	5	Kleriker" />Kleriker	Erkenntniszauber	Ritual	1 Minute	VGM	nein	PHB, SRD, FF2G	239	223
+Hölzerner Weg	Tree Stride	5	Druide" />Druide Waldläufer" />Waldläufer	Beschwörung	nein	1 Aktion	VG	Konz.	PHB, SRD, FF2G	241	283
+Infernalisches Herbeirufen	Infernal Calling	5	Hexenmeister" />Hexenmeister Magier" />Magier	Beschwörung	nein	1 Minute	VGMgp	Konz.	XGE	157	158
+Insektenplage	Insect Plague	5	Druide" />Druide Kleriker" />Kleriker Zauberer" />Zauberer	Beschwörung	nein	1 Aktion	VGM	Konz.	PHB, SRD, FF2G	241	254
+Kontakt zu anderen Ebenen	Contact Other Plane	5	Hexenmeister" />Hexenmeister Magier" />Magier	Erkenntniszauber	Ritual	1 Minute	V	nein	PHB, SRD, FF2G	244	226
+Kreis der Macht	Circle of Power	5	Paladin" />Paladin	Bannzauber	nein	1 Aktion	V	Konz.	PHB	243	221
+Kreis der Teleportation	Teleportation Circle	5	Barde" />Barde Magier" />Magier Zauberer" />Zauberer	Beschwörung	nein	1 Minute	VMgp	nein	PHB, SRD, FF2G	244	282
+Kältekegel	Cone of Cold	5	Magier" />Magier Zauberer" />Zauberer	Hervorrufung	nein	1 Aktion	VGM	nein	PHB, SRD, FF2G	243	224
+Lichtwand	Wall of Light	5	Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer	Hervorrufung	nein	1 Aktion	VGM	Konz.	XGE	160	170
+Mahlstrom	Maelstrom	5	Druide" />Druide	Hervorrufung	nein	1 Aktion	VGM	Konz.	XGE, PotA, EEPC	162	160
+Massen-Wunden Heilen	Mass Cure Wounds	5	Barde" />Barde Druide" />Druide Kleriker" />Kleriker	Hervorrufung	nein	1 Aktion	VG	nein	PHB, SRD, FF2G	249	258
+Monster festhalten	Hold Monster	5	Barde" />Barde Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer	Verzauberung	nein	1 Aktion	VGM	Konz.	PHB, SRD, FF2G	251	251
+Negativer Energiefluss	Negative Energy Flood	5	Hexenmeister" />Hexenmeister Magier" />Magier	Nekromantie	nein	1 Aktion	VM	nein	XGE	163	163
+Opferung	Immolation	5	Magier" />Magier Zauberer" />Zauberer	Hervorrufung	nein	1 Aktion	V	Konz.	XGE, PotA, EEPC	163	158
+Person beherrschen	Dominate Person	5	Barde" />Barde Magier" />Magier Zauberer" />Zauberer	Verzauberung	nein	1 Aktion	VG	Konz.	PHB, SRD, FF2G	254	235
+Pfeilsalve beschwören	Conjure Volley	5	Waldläufer" />Waldläufer	Beschwörung	nein	1 Aktion	VGM	nein	PHB	255	226
+Rarys telepathisches Band	Rary's Telepathic Bond	5	Magier" />Magier	Erkenntniszauber	Ritual	1 Aktion	VGM	nein	PHB, SRD	257	270
+Sagenkunde	Legend Lore	5	Barde" />Barde Kleriker" />Kleriker Magier" />Magier	Erkenntniszauber	nein	10 Minuten	VGMgp	nein	PHB, SRD, FF2G	260	254
+Schneller Köcher	Swift Quiver	5	Waldläufer" />Waldläufer	Verwandlung	nein	1 Bonus-Aktion	VGM	Konz.	PHB	261	279
+Schutzhülle gegen Lebendes	Antilife Shell	5	Druide" />Druide	Bannzauber	nein	1 Aktion	VG	Konz.	PHB, SRD, FF2G	262	213
+Sonnenaufgang	Dawn	5	Kleriker" />Kleriker Magier" />Magier	Hervorrufung	nein	1 Aktion	VGMgp	Konz.	XGE	165	153
+Stahlwindschlag	Steel Wind Strike	5	Magier" />Magier Waldläufer" />Waldläufer	Beschwörung	nein	1 Aktion	GMgp	nein	XGE	165	166
+Steinwand	Wall of Stone	5	Druide" />Druide Magier" />Magier Zauberer" />Zauberer Artificer" />Artificer	Hervorrufung	nein	1 Aktion	VGM	Konz.	PHB, SRD, FF2G	268	287
+Steinwandeln	Transmute Rock	5	Druide" />Druide Magier" />Magier Artificer" />Artificer	Verwandlung	nein	1 Aktion	VGM	nein	XGE, PotA, EEPC	165	169
+Synaptisches Rauschen	Synaptic Static	5	Barde" />Barde Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer	Verzauberung	nein	1 Aktion	VG	nein	XGE	166	167
+Telekinese	Telekinesis	5	Magier" />Magier Zauberer" />Zauberer	Verwandlung	nein	1 Aktion	VG	Konz.	PHB, SRD, FF2G	271	280
+Todeswolke	Cloudkill	5	Magier" />Magier Zauberer" />Zauberer	Beschwörung	nein	1 Aktion	VG	Konz.	PHB, SRD, FF2G	275	222
+Tote erwecken	Raise Dead	5	Barde" />Barde Kleriker" />Kleriker Paladin" />Paladin	Nekromantie	nein	1 Stunde	VGMgp	nein	PHB, SRD, FF2G	276	270
+Totentanz	Danse Macabre	5	Hexenmeister" />Hexenmeister Magier" />Magier	Nekromantie	nein	1 Aktion	VG	Konz.	XGE	167	153
+Traum	Dream	5	Barde" />Barde Hexenmeister" />Hexenmeister Magier" />Magier	Illusion	nein	1 Minute	VGM	nein	PHB, SRD, FF2G	276	236
+Verbannendes Niederstrecken	Banishing Smite	5	Paladin" />Paladin	Bannzauber	nein	1 Bonus-Aktion	V	Konz.	PHB	278	216
+Vollständige Genesung	Greater Restoration	5	Barde" />Barde Druide" />Druide Kleriker" />Kleriker Artificer" />Artificer	Bannzauber	nein	1 Aktion	VGMgp	nein	PHB, SRD, FF2G	281	246
+Weihen	Hallow	5	Kleriker" />Kleriker	Hervorrufung	nein	24 Stunden	VGMgp	nein	PHB, SRD, FF2G	285	249
+Wiedergeburt	Reincarnate	5	Druide" />Druide	Verwandlung	nein	1 Stunde	VGMgp	nein	PHB, SRD, FF2G	286	271
+Wind kontrollieren	Control Winds	5	Druide" />Druide Magier" />Magier Zauberer" />Zauberer	Verwandlung	nein	1 Aktion	VG	Konz.	XGE, PotA, EEPC	169	152
+Wände passieren	Passwall	5	Magier" />Magier	Verwandlung	nein	1 Aktion	VGM	nein	PHB, SRD, FF2G	283	264
+Zerstörerische Woge	Destructive Wave	5	Paladin" />Paladin	Hervorrufung	nein	1 Aktion	V	nein	PHB	288	231
+Zorn der Natur	Wrath of Nature	5	Druide" />Druide Waldläufer" />Waldläufer	Hervorrufung	nein	1 Aktion	VG	Konz.	XGE	171	171
+Äusserlichkeiten	Seeming	5	Barde" />Barde Magier" />Magier Zauberer" />Zauberer	Illusion	nein	1 Aktion	VG	nein	PHB, SRD, FF2G	216	274
+Arkanes Tor	Arcane Gate	6	Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer	Beschwörung	nein	1 Aktion	VG	Konz.	PHB	213	214
+Auflösung	Disintegrate	6	Magier" />Magier Zauberer" />Zauberer	Verwandlung	nein	1 Aktion	VGM	nein	PHB, SRD, FF2G	215	233
+Böser Blick	Eyebite	6	Barde" />Barde Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer	Nekromantie	nein	1 Aktion	VG	Konz.	PHB, SRD, FF2G	218	238
+Dornenwand	Wall of Thorns	6	Druide" />Druide	Beschwörung	nein	1 Aktion	VGM	Konz.	PHB, SRD, FF2G	222	287
+Drawmijs sofortige Herbeizauberung	Drawmij's Instant Summons	6	Magier" />Magier	Beschwörung	Ritual	1 Minute	VGMgp	nein	PHB	222	235
+Druidenhain	Druid Grove	6	Druide" />Druide	Bannzauber	nein	10 Minuten	VGM	nein	XGE	153	154
+Eiswand	Wall of Ice	6	Magier" />Magier	Hervorrufung	nein	1 Aktion	VGM	Konz.	PHB, SRD, FF2G	225	285
+Erde bewegen	Move Earth	6	Druide" />Druide Magier" />Magier Zauberer" />Zauberer	Verwandlung	nein	1 Aktion	VGM	Konz.	PHB, SRD, FF2G	226	263
+Feenwesen beschwören	Conjure Fey	6	Druide" />Druide Hexenmeister" />Hexenmeister	Beschwörung	nein	1 Minute	VG	Konz.	PHB, SRD	228	226
+Fizbans Platinschild	Fizban's Platinum Shield	6		Bannzauber	nein	1 Bonus-Aktion	VGM	Konz.	FToD	20	20
+Fleisch zu Stein	Flesh to Stone	6	Hexenmeister" />Hexenmeister Magier" />Magier	Verwandlung	nein	1 Aktion	VGM	Konz.	PHB, SRD, FF2G	231	243
+Gefängnis für den Verstand	Mental Prison	6	Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer	Illusion	nein	1 Aktion	G	Konz.	XGE	156	161
+Heilung	Heal	6	Druide" />Druide Kleriker" />Kleriker	Hervorrufung	nein	1 Aktion	VG	nein	PHB, SRD, FF2G	239	250
+Heldenmahl	Heroes' Feast	6	Druide" />Druide Kleriker" />Kleriker	Beschwörung	nein	10 Minuten	VGMgp	nein	PHB, SRD, FF2G	240	250
+Homunkulus erschaffen	Create Homunculus	6	Magier" />Magier	Verwandlung	nein	1 Stunde	VGMgp	nein	XGE	157	152
+Investitur der Flammen	Investiture of Flame	6	Druide" />Druide Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer	Verwandlung	nein	1 Aktion	VG	Konz.	XGE, PotA, EEPC	158	159
+Investitur des Eises	Investiture of Ice	6	Druide" />Druide Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer	Verwandlung	nein	1 Aktion	VG	Konz.	XGE, PotA, EEPC	159	159
+Investitur des Gesteins	Investiture of Stone	6	Druide" />Druide Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer	Verwandlung	nein	1 Aktion	VG	Konz.	XGE, PotA, EEPC	159	159
+Investitur des Windes	Investiture of Wind	6	Druide" />Druide Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer	Verwandlung	nein	1 Aktion	VG	Konz.	XGE, PotA, EEPC	159	160
+Klingenbarriere	Blade Barrier	6	Kleriker" />Kleriker	Hervorrufung	nein	1 Aktion	VG	Konz.	PHB, SRD, FF2G	243	218
+Knochen der Erde	Bones of the Earth	6	Druide" />Druide	Verwandlung	nein	1 Aktion	VG	nein	XGE, PotA, EEPC	159	150
+Kugel der Unverwundbarkeit	Globe of Invulnerability	6	Magier" />Magier Zauberer" />Zauberer	Bannzauber	nein	1 Aktion	VGM	Konz.	PHB, SRD, FF2G	245	245
+Kugelblitz	Chain Lightning	6	Magier" />Magier Zauberer" />Zauberer	Hervorrufung	nein	1 Aktion	VGM	nein	PHB, SRD, FF2G	245	221
+Leid	Harm	6	Kleriker" />Kleriker	Nekromantie	nein	1 Aktion	VG	nein	PHB, SRD, FF2G	245	249
+Magisches Gefäß	Magic Jar	6	Magier" />Magier	Nekromantie	nein	1 Minute	VGMgp	nein	PHB, SRD, FF2G	248	257
+Massen-Einflüsterung	Mass Suggestion	6	Barde" />Barde Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer	Verzauberung	nein	1 Aktion	VM	nein	PHB, SRD, FF2G	249	258
+Notfall	Contingency	6	Magier" />Magier	Hervorrufung	nein	10 Minuten	VGMgp	nein	PHB, SRD, FF2G	253	227
+Otilukes Frostsphäre	Otiluke's Freezing Sphere	6	Magier" />Magier	Hervorrufung	nein	1 Aktion	VGM	nein	PHB, SRD	254	263
+Ottos unwiderstehlicher Tanz	Otto's Irresistible Dance	6	Barde" />Barde Magier" />Magier	Verzauberung	nein	1 Aktion	V	Konz.	PHB, SRD	254	264
+Pflanzentor	Transport via Plants	6	Druide" />Druide	Beschwörung	nein	1 Aktion	VG	nein	PHB, SRD, FF2G	255	283
+Rückruf	Word of Recall	6	Kleriker" />Kleriker	Beschwörung	nein	1 Aktion	V	nein	PHB, SRD, FF2G	259	289
+Seelenkäfig	Soul Cage	6	Hexenmeister" />Hexenmeister Magier" />Magier	Nekromantie	nein	1 Reaktion	VGMgp	nein	XGE	164	165
+Sonnenstrahl	Sunbeam	6	Druide" />Druide Kleriker" />Kleriker Magier" />Magier Zauberer" />Zauberer	Hervorrufung	nein	1 Aktion	VGM	Konz.	PHB, SRD, FF2G	266	279
+Streuung	Scatter	6	Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer	Bannzauber	nein	1 Aktion	V	nein	XGE	166	164
+Tashas außerweltliche Gestalt	Tasha's Otherworldly Guise	6	Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer	Verwandlung	nein	1 Bonus-Aktion	VGMgp	Konz.	TCoE	111	116
+Tensers Transformation	Tenser's Transformation	6	Magier" />Magier	Verwandlung	nein	1 Aktion	VGM	Konz.	XGE	167	168
+Todeskreis	Circle of Death	6	Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer	Nekromantie	nein	1 Aktion	VGMgp	nein	PHB, SRD, FF2G	274	221
+Unhold beschwören	Summon Fiend	6	Hexenmeister" />Hexenmeister Magier" />Magier	Beschwörung	nein	1 Aktion	VGMgp	Konz.	TCoE	113	112
+Untote erschaffen	Create Undead	6	Hexenmeister" />Hexenmeister Kleriker" />Kleriker Magier" />Magier	Nekromantie	nein	1 Minute	VGMgp	nein	PHB, SRD, FF2G	277	229
+Urtümlicher Schutz	Primordial Ward	6	Druide" />Druide	Bannzauber	nein	1 Aktion	VG	Konz.	XGE, PotA, EEPC	168	163
+Verbündeter aus den Ebenen	Planar Ally	6	Kleriker" />Kleriker	Beschwörung	nein	10 Minuten	VG	nein	PHB, SRD, FF2G	279	265
+Vorbestimmtes Trugbild	Programmed Illusion	6	Barde" />Barde Magier" />Magier	Illusion	nein	1 Aktion	VGMgp	nein	PHB, SRD, FF2G	282	269
+Wahrer Blick	True Seeing	6	Barde" />Barde Hexenmeister" />Hexenmeister Kleriker" />Kleriker Magier" />Magier Zauberer" />Zauberer	Erkenntniszauber	nein	1 Aktion	VGMgp	nein	PHB, SRD, FF2G	283	284
+Weg finden	Find the Path	6	Barde" />Barde Druide" />Druide Kleriker" />Kleriker	Erkenntniszauber	nein	1 Minute	VGMgp	Konz.	PHB, SRD, FF2G	284	240
+Windwandeln	Wind Walk	6	Druide" />Druide	Verwandlung	nein	1 Minute	VGM	nein	PHB, SRD, FF2G	287	288
+Wächter und Hüter	Guards and Wards	6	Barde" />Barde Magier" />Magier	Bannzauber	nein	10 Minuten	VGMgp	nein	PHB, SRD, FF2G	282	248
+Zutritt verwehren	Forbiddance	6	Kleriker" />Kleriker	Bannzauber	Ritual	10 Minuten	VGMgp	nein	PHB, SRD, FF2G	289	243
+Arkane Spiegelung	Mirage Arcane	7	Barde" />Barde Druide" />Druide Magier" />Magier	Illusion	nein	10 Minuten	VG	nein	PHB, SRD, FF2G	213	260
+Auferstehung	Resurrection	7	Barde" />Barde Kleriker" />Kleriker	Nekromantie	nein	1 Stunde	VGMgp	nein	PHB, SRD, FF2G	215	272
+Celestische Wesen beschwören	Conjure Celestial	7	Kleriker" />Kleriker	Beschwörung	nein	1 Minute	VG	Konz.	PHB, SRD	240	225
+Drakonische Verwandlung	Draconic Transformation	7		Verwandlung	nein	1 Aktion	VGM	Konz.	FToD	19	19
+Ebenenwechsel	Plane Shift	7	Druide" />Druide Hexenmeister" />Hexenmeister Kleriker" />Kleriker Magier" />Magier Zauberer" />Zauberer	Beschwörung	nein	1 Aktion	VGMgp	nein	PHB, SRD, FF2G	223	266
+Energiekäfig	Forcecage	7	Barde" />Barde Hexenmeister" />Hexenmeister Magier" />Magier	Hervorrufung	nein	1 Aktion	VGMgp	nein	PHB, SRD, FF2G	226	243
+Feuersturm	Fire Storm	7	Druide" />Druide Kleriker" />Kleriker Zauberer" />Zauberer	Hervorrufung	nein	1 Aktion	VG	nein	PHB, SRD, FF2G	229	242
+Finger des Todes	Finger of Death	7	Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer	Nekromantie	nein	1 Aktion	VG	nein	PHB, SRD, FF2G	230	241
+Göttliches Wort	Divine Word	7	Kleriker" />Kleriker	Hervorrufung	nein	1 Bonus-Aktion	V	nein	PHB, SRD, FF2G	238	234
+Krone der Sterne	Crown of Stars	7	Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer	Hervorrufung	nein	1 Aktion	VG	nein	XGE	160	152
+Mordenkainens Herrliches Herrenhaus	Mordenkainen's Magnificent Mansion	7	Barde" />Barde Magier" />Magier	Beschwörung	nein	1 Minute	VGMgp	nein	PHB, SRD	251	261
+Mordenkainens Schwert	Mordenkainen's Sword	7	Barde" />Barde Magier" />Magier	Hervorrufung	nein	1 Aktion	VGMgp	Konz.	PHB	252	262
+Regenbogenspiel	Prismatic Spray	7	Magier" />Magier Zauberer" />Zauberer	Hervorrufung	nein	1 Aktion	VG	nein	PHB, SRD, FF2G	257	267
+Regeneration	Regenerate	7	Barde" />Barde Druide" />Druide Kleriker" />Kleriker	Verwandlung	nein	1 Minute	VGM	nein	PHB, SRD, FF2G	257	271
+Schwerkraft umkehren	Reverse Gravity	7	Druide" />Druide Magier" />Magier Zauberer" />Zauberer	Verwandlung	nein	1 Aktion	VGM	Konz.	PHB, SRD, FF2G	264	272
+Simulakrum	Simulacrum	7	Magier" />Magier	Illusion	nein	12 Stunden	VGMgp	nein	PHB, SRD, FF2G	265	276
+Spätzündender Feuerball	Delayed Blast Fireball	7	Magier" />Magier Zauberer" />Zauberer	Hervorrufung	nein	1 Aktion	VGM	Konz.	PHB, SRD, FF2G	266	230
+Symbol	Symbol	7	Barde" />Barde Kleriker" />Kleriker Magier" />Magier	Bannzauber	nein	1 Minute	VGMgp	nein	PHB, SRD, FF2G	270	280
+Teleportieren	Teleport	7	Barde" />Barde Magier" />Magier Zauberer" />Zauberer	Beschwörung	nein	1 Aktion	V	nein	PHB, SRD, FF2G	271	281
+Tempel der Götter	Temple of the Gods	7	Kleriker" />Kleriker	Beschwörung	nein	1 Stunde	VGMgp	nein	XGE	166	167
+Traum vom blauen Schleier	Dream of the Blue Veil	7	Barde" />Barde Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer	Hervorrufung	nein	10 Minuten	VGM	nein	TCoE	112	106
+Trugbild projizieren	Project Image	7	Barde" />Barde Magier" />Magier	Illusion	nein	1 Aktion	VGMgp	Konz.	PHB, SRD, FF2G	276	270
+Verbergen	Sequester	7	Magier" />Magier	Verwandlung	nein	1 Aktion	VGMgp	nein	PHB, SRD, FF2G	278	274
+Wirbelwind	Whirlwind	7	Druide" />Druide Magier" />Magier Zauberer" />Zauberer	Hervorrufung	nein	1 Aktion	VM	Konz.	XGE, PotA, EEPC	170	171
+Wort der Macht: Schmerz	Power Word Pain	7	Hexenmeister" />Hexenmeister Kleriker" />Kleriker Magier" />Magier Zauberer" />Zauberer	Verzauberung	nein	1 Aktion	V	nein	XGE	171	163
+Ätherische Gestalten	Etherealness	7	Barde" />Barde Hexenmeister" />Hexenmeister Kleriker" />Kleriker Magier" />Magier Zauberer" />Zauberer	Verwandlung	nein	1 Aktion	VG	nein	PHB, SRD, FF2G	214	238
+Abi-Dalzims schreckliches Welken	Abi-Dalzim's Horrid Wilting	8	Magier" />Magier Zauberer" />Zauberer	Nekromantie	nein	1 Aktion	VGM	nein	XGE, PotA, EEPC	150	150
+Antimagisches Feld	Antimagic Field	8	Kleriker" />Kleriker Magier" />Magier	Bannzauber	nein	1 Aktion	VGM	Konz.	PHB, SRD, FF2G	212	213
+Antipathie/Sympathie	Antipathy/Sympathy	8	Druide" />Druide Magier" />Magier	Verzauberung	nein	1 Stunde	VGM	nein	PHB, SRD, FF2G	212	214
+Erdbeben	Earthquake	8	Druide" />Druide Kleriker" />Kleriker Zauberer" />Zauberer	Hervorrufung	nein	1 Aktion	VGM	Konz.	PHB, SRD, FF2G	226	236
+Flammende Wolke	Incendiary Cloud	8	Magier" />Magier Zauberer" />Zauberer	Beschwörung	nein	1 Aktion	VG	Konz.	PHB, SRD, FF2G	231	253
+Gedankenleere	Mind Blank	8	Barde" />Barde Magier" />Magier	Bannzauber	nein	1 Aktion	VG	nein	PHB, SRD, FF2G	234	259
+Halbebene	Demiplane	8	Hexenmeister" />Hexenmeister Magier" />Magier	Beschwörung	nein	1 Aktion	G	nein	PHB, SRD, FF2G	238	231
+Heilige Aura	Holy Aura	8	Kleriker" />Kleriker	Bannzauber	nein	1 Aktion	VGMgp	Konz.	PHB, SRD, FF2G	239	251
+Illusorischer Drache	Illusory Dragon	8	Magier" />Magier	Illusion	nein	1 Aktion	G	Konz.	XGE	157	157
+Irrgarten	Maze	8	Magier" />Magier	Beschwörung	nein	1 Aktion	VG	Konz.	PHB, SRD, FF2G	242	258
+Klon	Clone	8	Magier" />Magier	Nekromantie	nein	1 Stunde	VGMgp	nein	PHB, SRD, FF2G	243	222
+Monster beherrschen	Dominate Monster	8	Barde" />Barde Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer	Verzauberung	nein	1 Aktion	VG	Konz.	PHB, SRD, FF2G	251	235
+Mächtige Festung	Mighty Fortress	8	Magier" />Magier	Beschwörung	nein	1 Minute	VGMgp	nein	XGE	161	161
+Redegewandheit	Glibness	8	Barde" />Barde Hexenmeister" />Hexenmeister	Verwandlung	nein	1 Aktion	V	nein	PHB, SRD, FF2G	257	245
+Schwachsinn	Feeblemind	8	Barde" />Barde Druide" />Druide Hexenmeister" />Hexenmeister Magier" />Magier	Verzauberung	nein	1 Aktion	VGM	nein	PHB, SRD, FF2G	263	239
+Sonnenfeuer	Sunburst	8	Druide" />Druide Kleriker" />Kleriker Magier" />Magier Zauberer" />Zauberer	Hervorrufung	nein	1 Aktion	VGM	nein	PHB, SRD, FF2G	266	279
+Telepathie	Telepathy	8	Magier" />Magier	Hervorrufung	nein	1 Aktion	VGM	nein	PHB	271	281
+Tierform	Animal Shapes	8	Druide" />Druide	Verwandlung	nein	1 Aktion	VG	Konz.	PHB, SRD, FF2G	273	212
+Tsunami	Tsunami	8	Druide" />Druide	Beschwörung	nein	1 Minute	VG	Konz.	PHB	277	284
+Verrücktmachende Finsternis	Maddening Darkness	8	Hexenmeister" />Hexenmeister Magier" />Magier	Hervorrufung	nein	1 Aktion	VM	Konz.	XGE	168	160
+Wetterkontrolle	Control Weather	8	Druide" />Druide Kleriker" />Kleriker Magier" />Magier	Verwandlung	nein	10 Minuten	VGM	Konz.	PHB, SRD, FF2G	285	228
+Wort der Macht: Betäubung	Power Word Stun	8	Barde" />Barde Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer	Verzauberung	nein	1 Aktion	V	nein	PHB, SRD, FF2G	287	267
+Astrale Projektion	Astral Projection	9	Hexenmeister" />Hexenmeister Kleriker" />Kleriker Magier" />Magier	Nekromantie	nein	1 Stunde	VGMgp	nein	PHB, SRD, FF2G	214	215
+Einkerkerung	Imprisonment	9	Hexenmeister" />Hexenmeister Magier" />Magier	Bannzauber	nein	1 Minute	VGMgp	nein	PHB, SRD, FF2G	224	252
+Gestaltwandel	Shapechange	9	Druide" />Druide Magier" />Magier	Verwandlung	nein	1 Aktion	VGMgp	Konz.	PHB, SRD, FF2G	235	274
+Katastrophenklinge	Blade of Disaster	9	Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer	Beschwörung	nein	1 Bonus-Aktion	VG	Konz.	TCoE, IDRotF	109	106
+Massen-Heilung	Mass Heal	9	Kleriker" />Kleriker	Hervorrufung	nein	1 Aktion	VG	nein	PHB, SRD, FF2G	249	258
+Massen-Verwandlung	Mass Polymorph	9	Barde" />Barde Magier" />Magier Zauberer" />Zauberer	Verwandlung	nein	1 Aktion	VGM	Konz.	XGE	162	160
+Meteoritenschwarm	Meteor Swarm	9	Magier" />Magier Zauberer" />Zauberer	Hervorrufung	nein	1 Aktion	VG	nein	PHB, SRD, FF2G	250	259
+Psychischer Schrei	Psychic Scream	9	Barde" />Barde Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer	Verzauberung	nein	1 Aktion	G	nein	XGE	163	163
+Regenbogenwand	Prismatic Wall	9	Magier" />Magier	Bannzauber	nein	1 Aktion	VG	nein	PHB, SRD, FF2G	257	267
+Sturm der Vergeltung	Storm of Vengeance	9	Druide" />Druide	Beschwörung	nein	1 Aktion	VG	Konz.	PHB, SRD, FF2G	269	279
+Tor	Gate	9	Kleriker" />Kleriker Magier" />Magier Zauberer" />Zauberer	Beschwörung	nein	1 Aktion	VGMgp	Konz.	PHB, SRD, FF2G	275	244
+Unheimliches Schicksal	Weird	9	Magier" />Magier	Illusion	nein	1 Aktion	VG	Konz.	PHB, SRD, FF2G	277	288
+Unverwundbarkeit	Invulnerability	9	Magier" />Magier	Bannzauber	nein	1 Aktion	VGMgp	Konz.	XGE	168	160
+Voraussicht	Foresight	9	Barde" />Barde Druide" />Druide Hexenmeister" />Hexenmeister Magier" />Magier	Erkenntniszauber	nein	1 Minute	VGM	nein	PHB, SRD, FF2G	282	244
+Wahre Auferstehung	True Resurrection	9	Druide" />Druide Kleriker" />Kleriker	Nekromantie	nein	1 Stunde	VGMgp	nein	PHB, SRD, FF2G	283	284
+Wahre Verwandlung	True Polymorph	9	Barde" />Barde Hexenmeister" />Hexenmeister Magier" />Magier	Verwandlung	nein	1 Aktion	VGM	Konz.	PHB, SRD, FF2G	283	283
+Wort der Macht: Heilung	Power Word Heal	9	Barde" />Barde Kleriker" />Kleriker	Hervorrufung	nein	1 Aktion	VG	nein	PHB	287	266
+Wort der Macht: Tod	Power Word Kill	9	Barde" />Barde Hexenmeister" />Hexenmeister Magier" />Magier Zauberer" />Zauberer	Verzauberung	nein	1 Aktion	V	nein	PHB, SRD, FF2G	287	266
+Wunsch	Wish	9	Magier" />Magier Zauberer" />Zauberer	Beschwörung	nein	1 Aktion	V	nein	PHB, SRD, FF2G	287	288
+Zeitstop	Time Stop	9	Magier" />Magier Zauberer" />Zauberer	Verwandlung	nein	1 Aktion	V	nein	PHB, SRD, FF2G	288	283
